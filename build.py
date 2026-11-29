@@ -105,13 +105,13 @@ I_CLOCK = '<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/>'
 
 PLANS = [
   ("Basic", 15, "Schedule and publish your own posts.", False,
-   ["3 social channels", "Unlimited scheduled posts", "Write, upload and schedule your own posts and videos", "One calendar for every channel", "Publishing status for every post", "1 brand"]),
+   ["Unlimited social channels", "Unlimited scheduled posts", "Write, upload and schedule your own posts and videos", "One calendar for every channel", "Publishing status for every post", "3 brands"]),
   ("Standard", 49, "AI writes and designs your posts.", False,
-   ["6 social channels", "60 AI posts a month, written for you", "AI-designed images for every post", "Daily trend and competitor research", "Approve by app, email or WhatsApp", "Plus everything in Basic"]),
+   ["Unlimited social channels", "5 brands", "60 AI posts a month, written for you", "AI-designed images for every post", "Daily trend and competitor research", "Approve by app, email or WhatsApp", "Plus everything in Basic"]),
   ("Pro", 129, "Your full AI social media team, with video.", True,
-   ["10 social channels", "120 AI posts a month", "20 AI videos a month: motion, cinematic and avatar", "Daily research and trend alerts", "Best-time posting", "Plus everything in Standard"]),
+   ["Unlimited social channels", "10 brands", "120 AI posts a month", "20 AI videos a month: motion, cinematic and avatar", "Daily research and trend alerts", "Best-time posting", "Plus everything in Standard"]),
   ("Ultra", 299, "For agencies and multi-brand businesses.", False,
-   ["25 social channels", "300 AI posts a month", "40 AI videos a month", "Unlimited brands", "Priority support", "Plus everything in Pro"]),
+   ["Unlimited social channels", "300 AI posts a month", "40 AI videos a month", "Unlimited brands", "Priority support", "Plus everything in Pro"]),
 ]
 
 def plan_card(name, price, tag, pop, feats):
