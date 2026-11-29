@@ -104,14 +104,14 @@ I_PEN = '<path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z
 I_CLOCK = '<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/>'
 
 PLANS = [
-  ("Basic", 49, "Schedule and publish your own posts.", False,
+  ("Basic", 15, "Schedule and publish your own posts.", False,
    ["3 social channels", "Unlimited scheduled posts", "Write, upload and schedule your own posts and videos", "One calendar for every channel", "Publishing status for every post", "1 brand"]),
-  ("Standard", 99, "AI writes and designs your posts.", False,
+  ("Standard", 49, "AI writes and designs your posts.", False,
    ["6 social channels", "60 AI posts a month, written for you", "AI-designed images for every post", "Daily trend and competitor research", "Approve by app, email or WhatsApp", "Plus everything in Basic"]),
-  ("Pro", 199, "Your full AI social media team, with video.", True,
+  ("Pro", 129, "Your full AI social media team, with video.", True,
    ["10 social channels", "120 AI posts a month", "20 AI videos a month: motion, cinematic and avatar", "Daily research and trend alerts", "Best-time posting", "Plus everything in Standard"]),
-  ("Ultra", 399, "For agencies and multi-brand businesses.", False,
-   ["25 social channels", "300 AI posts a month", "50 AI videos a month", "3 brands", "Priority support", "Plus everything in Pro"]),
+  ("Ultra", 299, "For agencies and multi-brand businesses.", False,
+   ["25 social channels", "300 AI posts a month", "40 AI videos a month", "3 brands", "Priority support", "Plus everything in Pro"]),
 ]
 
 def plan_card(name, price, tag, pop, feats):
