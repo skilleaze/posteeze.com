@@ -104,14 +104,14 @@ I_PEN = '<path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z
 I_CLOCK = '<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/>'
 
 PLANS = [
-  ("Basic", 49, "For a small business getting consistent.", False,
-   ["3 social channels", "30 AI posts a month", "AI-designed images and captions", "Weekly industry research", "Auto-scheduling and posting", "1 brand"]),
-  ("Standard", 99, "For brands that want video, too.", False,
-   ["6 social channels", "60 AI posts a month", "8 AI short videos a month", "Daily trend and industry research", "Auto-scheduling and posting", "1 brand"]),
-  ("Pro", 199, "Your full AI social media team.", True,
-   ["10 social channels", "120 AI posts a month", "20 AI videos, including cinematic", "Daily research and trend alerts", "Best-time posting", "Team and client approvals"]),
+  ("Basic", 49, "Schedule and publish your own posts.", False,
+   ["3 social channels", "Unlimited scheduled posts", "Write, upload and schedule your own posts and videos", "One calendar for every channel", "Publishing status for every post", "1 brand"]),
+  ("Standard", 99, "AI writes and designs your posts.", False,
+   ["6 social channels", "60 AI posts a month, written for you", "AI-designed images for every post", "Daily trend and competitor research", "Approve by app, email or WhatsApp", "Plus everything in Basic"]),
+  ("Pro", 199, "Your full AI social media team, with video.", True,
+   ["10 social channels", "120 AI posts a month", "20 AI videos a month: motion, cinematic and avatar", "Daily research and trend alerts", "Best-time posting", "Plus everything in Standard"]),
   ("Ultra", 399, "For agencies and multi-brand businesses.", False,
-   ["25 social channels", "300 AI posts a month", "50 AI videos, including cinematic", "Everything in Pro", "3 brands", "Priority support"]),
+   ["25 social channels", "300 AI posts a month", "50 AI videos a month", "3 brands", "Priority support", "Plus everything in Pro"]),
 ]
 
 def plan_card(name, price, tag, pop, feats):
@@ -212,7 +212,7 @@ INDEX = head("Posteeze: your AI social media manager",
 <section id="pricing"><div class="wrap">
 <div class="eyebrow">Pricing</div>
 <h2>Simple plans, in US dollars.</h2>
-<p class="sub">Start with a 3-day free trial: 7 AI posts and 2 AI videos, no card needed. Every plan includes AI research, competitor analysis, design, writing and auto-posting. Connect your own HeyGen, ElevenLabs, Higgsfield or Claude for unlimited AI video and avatars. Change or cancel any time.</p>
+<p class="sub">Every plan starts with a 3-day free trial of everything: 7 AI posts and 2 AI videos, no card needed. Basic is a scheduler for your own posts, Standard adds AI posts and images, and Pro adds AI video. Change or cancel any time.</p>
 <div class="plans">{''.join(plan_card(*p) for p in PLANS)}</div>
 </div></section>
 
@@ -222,9 +222,10 @@ INDEX = head("Posteeze: your AI social media manager",
 <details open><summary>Does it really post by itself?</summary><p>Yes. Once your plan is set, Posteeze creates and schedules your posts and publishes them on time. You can review each post first, or turn on full autopilot.</p></details>
 <details><summary>How do I approve posts?</summary><p>Choose during setup: in the Posteeze app, by email, on WhatsApp, or all three. Each preview comes with Approve and Request changes buttons, so you can sign off from your phone in seconds.</p></details>
 <details><summary>How does it know my business?</summary><p>During setup you describe your business, audience, offers and tone. Posteeze turns that into a brand brief and uses it for every idea, design and caption.</p></details>
-<details><summary>What kind of videos can it make?</summary><p>Short AI videos, cinematic clips and motion graphics sized for Reels, TikTok and YouTube Shorts. The number per month depends on your plan.</p></details>
+<details><summary>What kind of videos can it make?</summary><p>On Pro and Ultra: motion videos, cinematic clips and talking-avatar videos sized for Reels, TikTok and YouTube Shorts. Connect your own HeyGen and ElevenLabs to use your own avatar and voice.</p></details>
 <details><summary>Do I need to share my social media passwords?</summary><p>No. You connect each account through the network's own official login, and you can disconnect it any time.</p></details>
-<details><summary>Can I use my own Higgsfield, Magnific or OpenAI account?</summary><p>Yes. Your plan includes AI credits, and you can connect your own accounts to create more.</p></details>
+<details><summary>Can I use my own Claude, HeyGen, ElevenLabs or Higgsfield account?</summary><p>Yes. Connect them in the app with our step-by-step guides to use your own avatar, voice and AI accounts, and to create more than your plan includes.</p></details>
+<details><summary>Can I use Posteeze just to schedule my posts?</summary><p>Yes. Basic is a scheduler: write or upload your own posts and videos, pick the time, and Posteeze publishes them to every channel.</p></details>
 <details><summary>What currency do you charge in?</summary><p>All plans are priced and billed in US dollars.</p></details>
 </div>
 </div></section>
