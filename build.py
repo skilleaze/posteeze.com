@@ -111,7 +111,7 @@ PLANS = [
   ("Pro", 129, "Your full AI social media team, with video.", True,
    ["10 social channels", "120 AI posts a month", "20 AI videos a month: motion, cinematic and avatar", "Daily research and trend alerts", "Best-time posting", "Plus everything in Standard"]),
   ("Ultra", 299, "For agencies and multi-brand businesses.", False,
-   ["25 social channels", "300 AI posts a month", "40 AI videos a month", "3 brands", "Priority support", "Plus everything in Pro"]),
+   ["25 social channels", "300 AI posts a month", "40 AI videos a month", "Unlimited brands", "Priority support", "Plus everything in Pro"]),
 ]
 
 def plan_card(name, price, tag, pop, feats):
