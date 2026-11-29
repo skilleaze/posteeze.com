@@ -7,7 +7,7 @@ SITE_URL = "https://posteeze.com"
 CONTACT = "support@posteeze.com"
 COMPANY = "[Company legal name]"          # fill in before submitting app reviews
 ADDRESS = "[Registered address], Dubai, United Arab Emirates"
-UPDATED = "26 November 2026"
+UPDATED = "29 November 2026"
 
 OUT = pathlib.Path(__file__).parent / "public"
 
@@ -272,9 +272,23 @@ PRIVACY = doc("privacy", "Privacy Policy", "How Posteeze collects, uses and prot
 </ul>
 <p>We use data from connected platforms only to provide these features to you. We do not sell personal data, and we do not use platform data for advertising or to build profiles of you.</p>
 
+<h2>Google user data (YouTube)</h2>
+<p>When you choose to connect a YouTube channel, Posteeze asks Google for these permissions, and only these:</p>
+<ul>
+<li><strong>Basic profile</strong> (<code>userinfo.profile</code>): your Google account name, ID and profile picture, so we can show which account is connected.</li>
+<li><strong>View your YouTube account</strong> (<code>youtube.readonly</code>): your channel's ID, title, handle and thumbnail, so you can pick the channel Posteeze publishes to.</li>
+<li><strong>Manage your YouTube videos</strong> (<code>youtube.upload</code>): to upload the videos you approve in Posteeze, with the title, description, privacy setting and thumbnail you approved, at the time you scheduled.</li>
+</ul>
+<p><strong>How we use it.</strong> We use Google user data only to connect your channel and publish the videos you approve. Nothing is uploaded to YouTube unless you approve it. We do not read, change or delete your existing videos, comments, playlists or subscriptions.</p>
+<p><strong>Storage and protection.</strong> We store your Google access and refresh tokens and your channel ID, name and thumbnail, encrypted in transit and stored securely on our servers. Only the systems that publish your posts can use them.</p>
+<p><strong>Sharing.</strong> We do not sell Google user data or share it with anyone, except our hosting provider that runs the Service for us, or where the law requires it. We do not use it for advertising, and we do not use it to develop, improve or train AI or machine-learning models.</p>
+<p><strong>Retention and deletion.</strong> We keep this data only while your YouTube channel is connected. When you disconnect YouTube in Posteeze or delete your account, we delete your Google tokens and channel details within 30 days. You can also revoke Posteeze's access at any time from your <a href="https://myaccount.google.com/permissions">Google account permissions page</a>, or ask us to delete your data at <a href="mailto:{CONTACT}">{CONTACT}</a>.</p>
+<p><strong>Limited Use.</strong> Posteeze's use and transfer of information received from Google APIs to any other app will adhere to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+<p><strong>YouTube.</strong> Posteeze uses YouTube API Services. By connecting YouTube you agree to the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>, and Google's handling of your data is covered by the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+
 <h2>Platform-specific terms</h2>
 <ul>
-<li><strong>YouTube:</strong> Posteeze uses YouTube API Services. By connecting YouTube you also agree to the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>, and Google's handling of data is covered by the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>. You can revoke our access at any time from your <a href="https://myaccount.google.com/permissions">Google security settings</a>.</li>
+<li><strong>YouTube:</strong> see "Google user data (YouTube)" above.</li>
 <li><strong>Meta (Facebook, Instagram, Threads), LinkedIn, X, TikTok, Pinterest and others:</strong> access is granted through each platform's official login and can be revoked in that platform's settings or by disconnecting the channel in Posteeze.</li>
 </ul>
 
@@ -388,6 +402,8 @@ if __name__ == "__main__":
         (OUT / name).mkdir()
         (OUT / name / "index.html").write_text(html)
     (OUT / "site.webmanifest").write_text(MANIFEST)
+    # Google Search Console ownership file; keep it, or verification is lost.
+    (OUT / "googlefa2d30d6b13406ab.html").write_text("google-site-verification: googlefa2d30d6b13406ab.html")
     (OUT / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {SITE_URL}/sitemap.xml\n")
     (OUT / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
         + "".join(f"<url><loc>{SITE_URL}/{p}</loc></url>" for p in ["", "privacy", "terms", "data-deletion"]) + "</urlset>\n")
