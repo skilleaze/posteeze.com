@@ -47,7 +47,7 @@ def head(title, desc, path=""):
 <body>
 <header><div class="wrap nav">
 <a href="/" aria-label="Posteeze home"><img src="/assets/logo-text-dark.svg" alt="Posteeze" width="170" height="30"></a>
-<nav><a href="/#how">How it works</a><a href="/#features">Features</a><a href="/#pricing">Pricing</a><a href="{APP_URL}/auth/login">Sign in</a><a class="btn" href="{APP_URL}/auth">Get started</a></nav>
+<nav><a href="/#how">How it works</a><a href="/#features">Features</a><a href="/#pricing">Pricing</a><a href="{APP_URL}/auth/login">Sign in</a><a class="btn" href="{APP_URL}/auth">Try free</a></nav>
 </div></header>
 <main>
 """
@@ -131,8 +131,9 @@ INDEX = head("Posteeze: your AI social media manager",
 <div class="pill"><span class="dot" aria-hidden="true"></span>Now in early access</div>
 <h1>Your AI social media manager, on <em>autopilot</em>.</h1>
 <p class="lead">Posteeze learns your business, researches your industry every day, designs your posts and videos, and publishes them to every channel at the best time. You approve, it does the rest.</p>
-<div class="cta"><a class="btn btn-lg" href="{APP_URL}/auth">Start your autopilot</a><a class="btn btn-lg ghost" href="#pricing">See pricing</a></div>
+<div class="cta"><a class="btn btn-lg" href="{APP_URL}/auth">Start your 3-day free trial</a><a class="btn btn-lg ghost" href="#pricing">See pricing</a></div>
 <ul class="trust">
+<li>{CHECK}3-day free trial, no card needed</li>
 <li>{CHECK}Set up in 4 simple steps</li>
 <li>{CHECK}Plans from $49 a month</li>
 <li>{CHECK}Approve posts on WhatsApp, email or in the app</li>
@@ -177,7 +178,7 @@ INDEX = head("Posteeze: your AI social media manager",
 <li><span class="n">3</span><h3>Tell the AI about your business</h3><p>Your products, audience, tone and goals. It becomes your brand brief.</p></li>
 <li><span class="n">4</span><h3>Choose your plan and go</h3><p>Pick posts per month and where you approve them: the app, email or WhatsApp. Then it plans, designs and schedules.</p></li>
 </ol>
-<div class="cta center"><a class="btn btn-lg" href="{APP_URL}/auth">Start your autopilot</a></div>
+<div class="cta center"><a class="btn btn-lg" href="{APP_URL}/auth">Start your 3-day free trial</a></div>
 </div></section>
 
 <section id="features"><div class="wrap">
@@ -211,7 +212,7 @@ INDEX = head("Posteeze: your AI social media manager",
 <section id="pricing"><div class="wrap">
 <div class="eyebrow">Pricing</div>
 <h2>Simple plans, in US dollars.</h2>
-<p class="sub">Every plan includes AI research, design, writing and auto-posting. Change or cancel any time.</p>
+<p class="sub">Start with a 3-day free trial: 7 AI posts and 2 AI videos, no card needed. Every plan includes AI research, competitor analysis, design, writing and auto-posting. Connect your own HeyGen, ElevenLabs, Higgsfield or Claude for unlimited AI video and avatars. Change or cancel any time.</p>
 <div class="plans">{''.join(plan_card(*p) for p in PLANS)}</div>
 </div></section>
 
@@ -231,10 +232,10 @@ INDEX = head("Posteeze: your AI social media manager",
 <section class="final"><div class="wrap final-box">
 <h2>Put your social media on autopilot today.</h2>
 <p>Set up in 4 steps. Your first month of posts is ready the same day.</p>
-<div class="cta"><a class="btn btn-lg" href="{APP_URL}/auth">Start your autopilot</a><a class="btn btn-lg ghost" href="mailto:{CONTACT}">Talk to us</a></div>
+<div class="cta"><a class="btn btn-lg" href="{APP_URL}/auth">Start your 3-day free trial</a><a class="btn btn-lg ghost" href="mailto:{CONTACT}">Talk to us</a></div>
 </div></section>
 
-<div class="sticky-cta" id="sticky-cta"><a class="btn" href="{APP_URL}/auth">Start your autopilot</a></div>
+<div class="sticky-cta" id="sticky-cta"><a class="btn" href="{APP_URL}/auth">Start your 3-day free trial</a></div>
 <script>
 (function(){{var bar=document.getElementById('sticky-cta');if(!('IntersectionObserver' in window)){{bar.classList.add('show');return;}}
 var seen=new Set();var io=new IntersectionObserver(function(es){{es.forEach(function(e){{e.isIntersecting?seen.add(e.target):seen.delete(e.target);}});bar.classList.toggle('show',seen.size===0);}});
