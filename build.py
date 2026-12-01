@@ -107,11 +107,11 @@ PLANS = [
   ("Basic", 15, "Schedule and publish your own posts.", False,
    ["Unlimited social channels and brands", "Write, upload and schedule your own posts and videos", "One calendar for every channel", "Approve from the app, WhatsApp or email", "Add credits any time to turn on AI posts"]),
   ("Standard", 49, "AI writes and designs your posts.", False,
-   ["3,000 AI credits every month", "AI writes and designs your posts, then posts them", "Daily research on your business and competitors", "Approve from the app, WhatsApp or email", "Unlimited social channels and brands", "Top up credits any time"]),
+   ["4,500 AI credits every month", "AI writes and designs your posts, then posts them", "Daily research on your business and competitors", "Approve from the app, WhatsApp or email", "Unlimited social channels and brands", "Top up credits any time"]),
   ("Pro", 129, "Your full AI social media team, with video.", True,
-   ["8,000 AI credits every month", "Motion, cinematic and avatar videos", "Best-time posting", "Approve from the app, WhatsApp or email", "Unlimited social channels and brands", "Plus everything in Standard"]),
+   ["12,000 AI credits every month", "Motion, cinematic and avatar videos", "Best-time posting", "Approve from the app, WhatsApp or email", "Unlimited social channels and brands", "Plus everything in Standard"]),
   ("Ultra", 299, "For agencies and multi-brand businesses.", False,
-   ["20,000 AI credits every month", "Motion, cinematic and avatar videos", "Priority support", "Unlimited social channels and brands", "Plus everything in Pro"]),
+   ["30,000 AI credits every month", "Motion, cinematic and avatar videos", "Priority support", "Unlimited social channels and brands", "Plus everything in Pro"]),
 ]
 
 def plan_card(name, price, tag, pop, feats):
@@ -210,7 +210,7 @@ INDEX = head("Posteeze: your AI social media manager",
 <h2>Cinematic AI video and studio-quality design, built in.</h2>
 </div>
 <div>
-<p class="sub">Posteeze uses leading AI models for writing, image and video, including Claude, Higgsfield and Magnific. Everything is built in: there are no AI accounts to connect.</p>
+<p class="sub">Posteeze uses leading AI models for writing, image and video, including Claude, Higgsfield and Magnific. Claude art-directs every creative, and top image and video models bring it to life. Everything is built in: there are no AI accounts to connect.</p>
 <div class="chips"><span>Claude</span><span>Higgsfield</span><span>Magnific</span><span>OpenAI</span></div>
 <p class="sub small">Prefer working in Claude? Add Posteeze to Claude and run your social media from a chat.</p>
 </div>
@@ -228,7 +228,7 @@ INDEX = head("Posteeze: your AI social media manager",
 <div class="faq">
 <details open><summary>Does it really post by itself?</summary><p>Yes. Once your plan is set, Posteeze creates and schedules your posts and publishes them on time. You can review each post first, or turn on full autopilot.</p></details>
 <details><summary>How do I approve posts?</summary><p>However you like: a notification in the Posteeze app, an email with an Approve button, or a WhatsApp message with the picture. On WhatsApp just reply OK to approve. Or turn on full autopilot.</p></details>
-<details><summary>How do credits work?</summary><p>1 credit is $0.01. An AI post with its image is about 14 credits, a motion video about 66 and an avatar video about 330. AI plans add credits every month, and top-ups never expire. Scheduling your own posts is always free.</p></details>
+<details><summary>How do credits work?</summary><p>1 credit is $0.01. A post written and art-directed by Claude with a top-model image is about 67 credits, a motion video about 110, a cinematic video about 374 and an avatar video about 330. AI plans add credits every month, and top-ups never expire. Scheduling your own posts is always free.</p></details>
 <details><summary>Is there a free trial?</summary><p>No, because every AI post and video has a real cost. Watch the demo above to see exactly what Posteeze makes, and email us if you have questions before you start.</p></details>
 <details><summary>How does it know my business?</summary><p>During setup you describe your business, audience, offers and tone. Posteeze turns that into a brand brief and uses it for every idea, design and caption.</p></details>
 <details><summary>What kind of videos can it make?</summary><p>On Pro and Ultra: motion videos, cinematic clips and talking-avatar videos sized for Reels, TikTok and YouTube Shorts.</p></details>
