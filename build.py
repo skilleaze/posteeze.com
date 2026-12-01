@@ -47,7 +47,7 @@ def head(title, desc, path=""):
 <body>
 <header><div class="wrap nav">
 <a href="/" aria-label="Posteeze home"><img src="/assets/logo-text-dark.svg" alt="Posteeze" width="170" height="30"></a>
-<nav><a href="/#how">How it works</a><a href="/#features">Features</a><a href="/#pricing">Pricing</a><a href="{APP_URL}/auth/login">Sign in</a><a class="btn" href="{APP_URL}/auth">Try free</a></nav>
+<nav><a href="/#how">How it works</a><a href="/#features">Features</a><a href="/#pricing">Pricing</a><a href="{APP_URL}/auth/login">Sign in</a><a class="btn" href="{APP_URL}/auth">Get started</a></nav>
 </div></header>
 <main>
 """
@@ -105,13 +105,13 @@ I_CLOCK = '<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/>'
 
 PLANS = [
   ("Basic", 15, "Schedule and publish your own posts.", False,
-   ["Unlimited social channels", "Unlimited scheduled posts", "Write, upload and schedule your own posts and videos", "One calendar for every channel", "Publishing status for every post", "Unlimited brands"]),
+   ["Unlimited social channels and brands", "Write, upload and schedule your own posts and videos", "One calendar for every channel", "Approve from the app, WhatsApp or email", "Add credits any time to turn on AI posts"]),
   ("Standard", 49, "AI writes and designs your posts.", False,
-   ["Unlimited social channels", "Unlimited brands", "60 AI posts a month, written for you", "AI-designed images for every post", "Daily trend and competitor research", "Approve by app, email or WhatsApp", "Plus everything in Basic"]),
+   ["3,000 AI credits every month", "AI writes and designs your posts, then posts them", "Daily research on your business and competitors", "Approve from the app, WhatsApp or email", "Unlimited social channels and brands", "Top up credits any time"]),
   ("Pro", 129, "Your full AI social media team, with video.", True,
-   ["Unlimited social channels", "Unlimited brands", "120 AI posts a month", "20 AI videos a month: motion, cinematic and avatar", "Daily research and trend alerts", "Best-time posting", "Plus everything in Standard"]),
+   ["8,000 AI credits every month", "Motion, cinematic and avatar videos", "Best-time posting", "Approve from the app, WhatsApp or email", "Unlimited social channels and brands", "Plus everything in Standard"]),
   ("Ultra", 299, "For agencies and multi-brand businesses.", False,
-   ["Unlimited social channels", "300 AI posts a month", "40 AI videos a month", "Unlimited brands", "Priority support", "Plus everything in Pro"]),
+   ["20,000 AI credits every month", "Motion, cinematic and avatar videos", "Priority support", "Unlimited social channels and brands", "Plus everything in Pro"]),
 ]
 
 def plan_card(name, price, tag, pop, feats):
@@ -131,15 +131,22 @@ INDEX = head("Posteeze: your AI social media manager",
 <div class="pill"><span class="dot" aria-hidden="true"></span>Now in early access</div>
 <h1>Your AI social media manager, on <em>autopilot</em>.</h1>
 <p class="lead">Posteeze learns your business, researches your industry every day, designs your posts and videos, and publishes them to every channel at the best time. You approve, it does the rest.</p>
-<div class="cta"><a class="btn btn-lg" href="{APP_URL}/auth">Start your 3-day free trial</a><a class="btn btn-lg ghost" href="#pricing">See pricing</a></div>
+<div class="cta"><a class="btn btn-lg" href="{APP_URL}/auth">Get started</a><a class="btn btn-lg ghost" href="#demo">Watch the demo</a></div>
 <ul class="trust">
-<li>{CHECK}3-day free trial, no card needed</li>
+<li>{CHECK}Nothing to connect: all AI included</li>
 <li>{CHECK}Set up in 4 simple steps</li>
-<li>{CHECK}Plans from $49 a month</li>
+<li>{CHECK}Plans from $15 a month</li>
 <li>{CHECK}Approve posts on WhatsApp, email or in the app</li>
 </ul>
 </div>
 {MOCKUP}
+</div></section>
+
+<section id="demo"><div class="wrap">
+<div class="eyebrow">See it in action</div>
+<h2>Watch Posteeze make and publish posts.</h2>
+<p class="sub">A short demo: setup, AI-made posts and videos, approval, and publishing to every channel.</p>
+<div class="demo-video"><iframe src="https://www.youtube-nocookie.com/embed/kZJGOt7yt3M?rel=0" title="Posteeze demo" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen></iframe></div>
 </div></section>
 
 <section class="strip" aria-label="Supported channels"><div class="wrap">
@@ -178,7 +185,7 @@ INDEX = head("Posteeze: your AI social media manager",
 <li><span class="n">3</span><h3>Tell the AI about your business</h3><p>Your products, audience, tone and goals. It becomes your brand brief.</p></li>
 <li><span class="n">4</span><h3>Choose your plan and go</h3><p>Pick posts per month and where you approve them: the app, email or WhatsApp. Then it plans, designs and schedules.</p></li>
 </ol>
-<div class="cta center"><a class="btn btn-lg" href="{APP_URL}/auth">Start your 3-day free trial</a></div>
+<div class="cta center"><a class="btn btn-lg" href="{APP_URL}/auth">Get started</a></div>
 </div></section>
 
 <section id="features"><div class="wrap">
@@ -203,16 +210,16 @@ INDEX = head("Posteeze: your AI social media manager",
 <h2>Cinematic AI video and studio-quality design, built in.</h2>
 </div>
 <div>
-<p class="sub">Posteeze uses leading AI models for writing, image and video, including Higgsfield and Magnific. AI credits are included in every plan.</p>
-<div class="chips"><span>Higgsfield</span><span>Magnific</span><span>OpenAI</span><span>Claude</span></div>
-<p class="sub small">Already have accounts? Connect your own Higgsfield, Magnific or OpenAI keys to generate beyond your plan. Prefer working in Claude? Connect Posteeze to Claude and run your social media from a chat.</p>
+<p class="sub">Posteeze uses leading AI models for writing, image and video, including Claude, Higgsfield and Magnific. Everything is built in: there are no AI accounts to connect.</p>
+<div class="chips"><span>Claude</span><span>Higgsfield</span><span>Magnific</span><span>OpenAI</span></div>
+<p class="sub small">Prefer working in Claude? Add Posteeze to Claude and run your social media from a chat.</p>
 </div>
 </div></section>
 
 <section id="pricing"><div class="wrap">
 <div class="eyebrow">Pricing</div>
 <h2>Simple plans, in US dollars.</h2>
-<p class="sub">Every plan starts with a 3-day free trial of everything: 7 AI posts and 2 AI videos, no card needed. Basic is a scheduler for your own posts, Standard adds AI posts and images, and Pro adds AI video. Change or cancel any time.</p>
+<p class="sub">AI plans include monthly credits for posts, images and videos, and you can top up any time ($10 = 1,000 credits). Basic is a scheduler for your own posts, Standard adds AI posts and images, and Pro adds AI video. Change or cancel any time.</p>
 <div class="plans">{''.join(plan_card(*p) for p in PLANS)}</div>
 </div></section>
 
@@ -220,11 +227,14 @@ INDEX = head("Posteeze: your AI social media manager",
 <div><div class="eyebrow">FAQ</div><h2>Questions, answered.</h2></div>
 <div class="faq">
 <details open><summary>Does it really post by itself?</summary><p>Yes. Once your plan is set, Posteeze creates and schedules your posts and publishes them on time. You can review each post first, or turn on full autopilot.</p></details>
-<details><summary>How do I approve posts?</summary><p>Choose during setup: in the Posteeze app, by email, on WhatsApp, or all three. Each preview comes with Approve and Request changes buttons, so you can sign off from your phone in seconds.</p></details>
+<details><summary>How do I approve posts?</summary><p>However you like: a notification in the Posteeze app, an email with an Approve button, or a WhatsApp message with the picture. On WhatsApp just reply OK to approve. Or turn on full autopilot.</p></details>
+<details><summary>How do credits work?</summary><p>1 credit is $0.01. An AI post with its image is about 14 credits, a motion video about 66 and an avatar video about 330. AI plans add credits every month, and top-ups never expire. Scheduling your own posts is always free.</p></details>
+<details><summary>Is there a free trial?</summary><p>No, because every AI post and video has a real cost. Watch the demo above to see exactly what Posteeze makes, and email us if you have questions before you start.</p></details>
 <details><summary>How does it know my business?</summary><p>During setup you describe your business, audience, offers and tone. Posteeze turns that into a brand brief and uses it for every idea, design and caption.</p></details>
-<details><summary>What kind of videos can it make?</summary><p>On Pro and Ultra: motion videos, cinematic clips and talking-avatar videos sized for Reels, TikTok and YouTube Shorts. Connect your own HeyGen and ElevenLabs to use your own avatar and voice.</p></details>
+<details><summary>What kind of videos can it make?</summary><p>On Pro and Ultra: motion videos, cinematic clips and talking-avatar videos sized for Reels, TikTok and YouTube Shorts.</p></details>
 <details><summary>Do I need to share my social media passwords?</summary><p>No. You connect each account through the network's own official login, and you can disconnect it any time.</p></details>
-<details><summary>Can I use my own Claude, HeyGen, ElevenLabs or Higgsfield account?</summary><p>Yes. Connect them in the app with our step-by-step guides to use your own avatar, voice and AI accounts, and to create more than your plan includes.</p></details>
+<details><summary>Do I need my own AI accounts?</summary><p>No. Posteeze includes all the AI it uses: writing, images, video, voice and research. There is nothing to connect except your social accounts.</p></details>
+<details><summary>Can I use Posteeze from Claude?</summary><p>Yes. Add Posteeze to Claude once, then ask Claude to write, schedule or check your posts in a normal chat.</p></details>
 <details><summary>Can I use Posteeze just to schedule my posts?</summary><p>Yes. Basic is a scheduler: write or upload your own posts and videos, pick the time, and Posteeze publishes them to every channel.</p></details>
 <details><summary>What currency do you charge in?</summary><p>All plans are priced and billed in US dollars.</p></details>
 </div>
@@ -232,11 +242,11 @@ INDEX = head("Posteeze: your AI social media manager",
 
 <section class="final"><div class="wrap final-box">
 <h2>Put your social media on autopilot today.</h2>
-<p>Set up in 4 steps. Your first month of posts is ready the same day.</p>
-<div class="cta"><a class="btn btn-lg" href="{APP_URL}/auth">Start your 3-day free trial</a><a class="btn btn-lg ghost" href="mailto:{CONTACT}">Talk to us</a></div>
+<p>Set up in 4 steps. Your first posts are ready the same day.</p>
+<div class="cta"><a class="btn btn-lg" href="{APP_URL}/auth">Get started</a><a class="btn btn-lg ghost" href="mailto:{CONTACT}">Talk to us</a></div>
 </div></section>
 
-<div class="sticky-cta" id="sticky-cta"><a class="btn" href="{APP_URL}/auth">Start your 3-day free trial</a></div>
+<div class="sticky-cta" id="sticky-cta"><a class="btn" href="{APP_URL}/auth">Get started</a></div>
 <script>
 (function(){{var bar=document.getElementById('sticky-cta');if(!('IntersectionObserver' in window)){{bar.classList.add('show');return;}}
 var seen=new Set();var io=new IntersectionObserver(function(es){{es.forEach(function(e){{e.isIntersecting?seen.add(e.target):seen.delete(e.target);}});bar.classList.toggle('show',seen.size===0);}});
