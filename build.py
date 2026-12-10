@@ -134,7 +134,7 @@ INDEX = head("Posteeze: your AI social media manager",
 <li>{CHECK}Nothing to connect: all AI included</li>
 <li>{CHECK}Set up in 4 simple steps</li>
 <li>{CHECK}First month of posting free, no card needed</li>
-<li>{CHECK}Approve posts by email or in the app</li>
+<li>{CHECK}Approve posts by email or in the app (WhatsApp coming soon)</li>
 </ul>
 </div>
 {MOCKUP}
@@ -226,7 +226,7 @@ INDEX = head("Posteeze: your AI social media manager",
 <div><div class="eyebrow">FAQ</div><h2>Questions, answered.</h2></div>
 <div class="faq">
 <details open><summary>Does it really post by itself?</summary><p>Yes. Once your plan is set, Posteeze creates and schedules your posts and publishes them on time. You can review each post first, or turn on full autopilot.</p></details>
-<details><summary>How do I approve posts?</summary><p>However you like: a notification in the Posteeze app, or an email with each post and its picture. Tap Approve, or tap Ask for a change, type what you want, and AI redoes it. Or turn on full autopilot.</p></details>
+<details><summary>How do I approve posts?</summary><p>However you like: a notification in the Posteeze app, or an email with each post and its picture. Tap Approve, or tap Ask for a change, type what you want, and AI redoes it. Or turn on full autopilot. Approving on WhatsApp is coming soon.</p></details>
 <details><summary>Can Posteeze make videos with my own face and voice?</summary><p>Yes, with the AI twin add-on (opening soon). Upload a 1–2 minute video of yourself and Posteeze learns your face, gestures and voice, then writes and makes 30-second talking videos for Reels, TikTok and Shorts. It's $10 one-time, including your first twin video; after that each 30-second twin video is 480 credits ($4.80). You approve every video before it goes out.</p></details>
 <details><summary>How do credits work?</summary><p>100 credits = $1. A post written and art-directed by Claude with a top-model image is about 27 credits, a short motion video about 120 and a cinematic video with sound about 600. AI credits come with the Growth and Pro plans, unused credits roll over, and you can top up any time. Starter has no AI credits: it is for scheduling and posting your own content.</p></details>
 <details><summary>Is there a free trial?</summary><p>Yes. Every new business gets its first month of scheduling and posting free, no card needed. After that, Starter is $20 a month. AI posts, designs and videos come with Growth and Pro.</p></details>
