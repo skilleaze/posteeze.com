@@ -294,12 +294,13 @@ CLAUDE_DOC = doc("claude", "Posteeze for Claude", "Schedule and publish social m
 <ul>
 <li><strong>List connected channels</strong> (read): your connected social accounts.</li>
 <li><strong>List businesses</strong> (read): the businesses (groups) in your account.</li>
-<li><strong>Get posting rules for a channel</strong>, <strong>Get post settings for a channel</strong>, <strong>Check a post before scheduling</strong> (read): limits and options for each network.</li>
+<li><strong>Get posting rules for a channel</strong>, <strong>Get post settings for a channel</strong> (read): limits and options for each network.</li>
 <li><strong>List scheduled and published posts</strong> (read): your calendar for a date range.</li>
 <li><strong>List media library</strong>, <strong>Check media upload status</strong> (read).</li>
 <li><strong>Get a link to connect a channel</strong> (read): returns a link you open to connect a new account.</li>
 <li><strong>Schedule or publish a post</strong> (write): schedules a post, or publishes it now, to the channels you choose.</li>
-<li><strong>Add media from a link</strong>, <strong>Upload media</strong> (write): adds an image or video to your media library for a post.</li>
+<li><strong>Add media from a link</strong>, <strong>Upload media</strong>, <strong>Start a media upload</strong> (write): adds an image or video to your media library for a post.</li>
+<li><strong>Run a channel action</strong> (write): fetches channel options a network needs before posting, such as a Pinterest board or a LinkedIn page.</li>
 <li><strong>Delete a scheduled post</strong> (write, destructive): removes a post that has not been published yet.</li>
 </ul>
 
