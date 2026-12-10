@@ -211,7 +211,7 @@ INDEX = head("Posteeze: your AI social media manager",
 <p class="sub">Posteeze uses leading AI models for writing, image and video, including Claude, Higgsfield and Magnific. Claude art-directs every creative, and top image and video models bring it to life. Everything is built in: there are no AI accounts to connect.</p>
 <div class="chips"><span>Claude</span><span>Higgsfield</span><span>Magnific</span><span>OpenAI</span></div>
 <p class="sub small">Prefer working in Claude? Add Posteeze to Claude and schedule posts from a chat. Free for your first month.</p>
-<a class="btn ghost" href="{APP_URL}/claude">Add Posteeze to Claude</a>
+<a class="btn ghost" href="/claude">Add Posteeze to Claude</a>
 </div>
 </div></section>
 
@@ -234,7 +234,7 @@ INDEX = head("Posteeze: your AI social media manager",
 <details><summary>What kind of videos can it make?</summary><p>Short motion videos and cinematic clips with sound, sized for Reels, TikTok and YouTube Shorts, on every option.</p></details>
 <details><summary>Do I need to share my social media passwords?</summary><p>No. You connect each account through the network's own official login, and you can disconnect it any time.</p></details>
 <details><summary>Do I need my own AI accounts?</summary><p>No. Posteeze includes all the AI it uses: writing, images, video, voice and research. There is nothing to connect except your social accounts.</p></details>
-<details><summary>Can I use Posteeze from Claude?</summary><p>Yes. Add Posteeze to Claude once, then ask Claude to write, schedule or check your posts in a normal chat. Posting from Claude is included in every plan, and free in your first month. <a href=\"https://app.posteeze.com/claude\">Connect Posteeze to Claude</a>.</p></details>
+<details><summary>Can I use Posteeze from Claude?</summary><p>Yes. Add Posteeze to Claude once, then ask Claude to write, schedule or check your posts in a normal chat. Posting from Claude is included in every plan, and free in your first month. <a href=\"/claude\">Connect Posteeze to Claude</a>.</p></details>
 <details><summary>Can I use Posteeze just to schedule my posts?</summary><p>Yes. That is the Starter plan: $20 a month, and your first month is free. Schedule and publish your own posts and videos to every channel, from the app or from Claude.</p></details>
 <details><summary>What currency do you charge in?</summary><p>All plans are priced and billed in US dollars.</p></details>
 </div>
@@ -261,6 +261,59 @@ def doc(path, title, desc, body):
 {body}
 </article></div>
 """ + FOOT
+
+
+INSTALL = "https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Posteeze&connectorUrl=https%3A%2F%2Fapp.posteeze.com%2Fmcp"
+
+CLAUDE_DOC = doc("claude", "Posteeze for Claude", "Schedule and publish social media posts from Claude with the Posteeze connector.", f"""
+<p>The Posteeze connector lets you schedule and publish posts to Instagram, Facebook, LinkedIn, TikTok, YouTube and other channels straight from a chat with Claude. Claude writes the post with you; Posteeze publishes it at the time you choose.</p>
+<p><a class="btn" href="{INSTALL}">Add Posteeze to Claude</a></p>
+
+<h2>Pricing</h2>
+<p>Your first month is free, no card needed. After that, posting from Claude is part of the Starter plan ($20/month). Growth ($49) and Pro ($99) add AI credits for posts, designs and videos made by Posteeze. See <a href="/#pricing">pricing</a>.</p>
+
+<h2>Set up</h2>
+<ol>
+<li>Create a free Posteeze account at <a href="{APP_URL}/signup?plan=starter">app.posteeze.com</a> and connect your social accounts through each network's official login.</li>
+<li>In Claude, open <strong>Settings → Connectors</strong>, choose <strong>Add custom connector</strong> and enter <code>https://app.posteeze.com/mcp</code> (or use the button above).</li>
+<li>Click <strong>Connect</strong>, sign in to Posteeze and allow access. Claude never sees your Posteeze password or your social media passwords.</li>
+<li>In a chat, open the tools menu and make sure Posteeze is switched on.</li>
+</ol>
+
+<h2>What you can ask</h2>
+<ul>
+<li>"Which channels do I have connected in Posteeze?"</li>
+<li>"Write a post about our weekend offer and schedule it to Instagram and Facebook tomorrow at 9am Dubai time."</li>
+<li>"Post this image to LinkedIn now: https://example.com/photo.jpg"</li>
+<li>"What do I have scheduled next week?"</li>
+<li>"Delete the post about the open house."</li>
+</ul>
+
+<h2>Tools</h2>
+<p>Read tools only look at your account. Write tools change something and Claude asks you before using them.</p>
+<ul>
+<li><strong>List connected channels</strong> (read): your connected social accounts.</li>
+<li><strong>List businesses</strong> (read): the businesses (groups) in your account.</li>
+<li><strong>Get posting rules for a channel</strong>, <strong>Get post settings for a channel</strong>, <strong>Check a post before scheduling</strong> (read): limits and options for each network.</li>
+<li><strong>List scheduled and published posts</strong> (read): your calendar for a date range.</li>
+<li><strong>List media library</strong>, <strong>Check media upload status</strong> (read).</li>
+<li><strong>Get a link to connect a channel</strong> (read): returns a link you open to connect a new account.</li>
+<li><strong>Schedule or publish a post</strong> (write): schedules a post, or publishes it now, to the channels you choose.</li>
+<li><strong>Add media from a link</strong>, <strong>Upload media</strong> (write): adds an image or video to your media library for a post.</li>
+<li><strong>Delete a scheduled post</strong> (write, destructive): removes a post that has not been published yet.</li>
+</ul>
+
+<h2>Your data</h2>
+<p>The connector only reaches the Posteeze account you signed in with. Posts you schedule appear on your Posteeze dashboard. You can disconnect at any time in Claude (Settings → Connectors) or remove social accounts in Posteeze. Read our <a href="/privacy">privacy policy</a> and <a href="/terms">terms</a>, or ask us to <a href="/data-deletion">delete your data</a>.</p>
+
+<h2>Help</h2>
+<ul>
+<li><strong>"Your free month of posting has ended"</strong>: choose a plan in <a href="{APP_URL}/billing">Credits &amp; plan</a>, then try again.</li>
+<li><strong>A channel is missing</strong>: connect it in the Posteeze app, then ask Claude to list your channels again.</li>
+<li><strong>Connector shows an error after sign-in</strong>: remove it in Claude's Connectors settings and add it again.</li>
+</ul>
+<p>Support: <a href="mailto:{CONTACT}">{CONTACT}</a></p>
+""")
 
 
 PRIVACY = doc("privacy", "Privacy Policy", "How Posteeze collects, uses and protects your data.", f"""
@@ -410,7 +463,7 @@ if __name__ == "__main__":
     shutil.copy(root / "style.css", OUT / "style.css")
     shutil.copy(root / "assets" / "favicon.ico", OUT / "favicon.ico")
     (OUT / "index.html").write_text(INDEX)
-    for name, html in [("privacy", PRIVACY), ("terms", TERMS), ("data-deletion", DELETION)]:
+    for name, html in [("privacy", PRIVACY), ("terms", TERMS), ("data-deletion", DELETION), ("claude", CLAUDE_DOC)]:
         (OUT / name).mkdir()
         (OUT / name / "index.html").write_text(html)
     (OUT / "site.webmanifest").write_text(MANIFEST)
@@ -418,5 +471,5 @@ if __name__ == "__main__":
     (OUT / "googlefa2d30d6b13406ab.html").write_text("google-site-verification: googlefa2d30d6b13406ab.html")
     (OUT / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {SITE_URL}/sitemap.xml\n")
     (OUT / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
-        + "".join(f"<url><loc>{SITE_URL}/{p}</loc></url>" for p in ["", "privacy", "terms", "data-deletion"]) + "</urlset>\n")
+        + "".join(f"<url><loc>{SITE_URL}/{p}</loc></url>" for p in ["", "privacy", "terms", "data-deletion", "claude"]) + "</urlset>\n")
     print("built", sorted(str(p.relative_to(OUT)) for p in OUT.rglob("*.html")))
