@@ -104,14 +104,12 @@ I_PEN = '<path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z
 I_CLOCK = '<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/>'
 
 PLANS = [
-  ("Pay as you go", 0, "No monthly fee. Buy credits when you need them.", False,
-   ["Top up from $10 (1,000 credits)", "Credits never expire", "Everything included: AI posts, designs and videos", "Unlimited channels and brands", "Approve from the app, WhatsApp or email", "Scheduling your own posts is free"]),
-  ("Starter", 19, "For a small business posting a few times a week.", False,
-   ["2,100 credits every month (about 77 AI posts)", "About 10% more than pay as you go", "Unused credits roll over", "Everything included", "Cancel any time"]),
-  ("Growth", 49, "Daily posts plus videos, for growing brands.", True,
-   ["5,400 credits every month (about 200 AI posts)", "About 10% more than pay as you go", "Unused credits roll over", "Everything included", "Cancel any time"]),
+  ("Starter", 20, "Schedule and post to all your channels. First month free.", False,
+   ["First month free, no card needed", "Schedule and post to every channel", "Unlimited channels and businesses", "Post from Claude with the Posteeze connector", "Calendar, approvals and WhatsApp alerts", "No AI credits (choose Growth or Pro for AI)", "Cancel any time"]),
+  ("Growth", 49, "Posting plus AI posts, designs and videos on autopilot.", True,
+   ["Everything in Starter", "5,400 AI credits every month (about 200 AI posts)", "AI posts, designs and videos on autopilot", "Unused credits roll over", "Extra credit top-ups any time", "Cancel any time"]),
   ("Pro", 99, "For busy brands and agencies.", False,
-   ["10,900 credits every month (about 400 AI posts)", "About 10% more than pay as you go", "Unused credits roll over", "Everything included", "Priority support"]),
+   ["Everything in Growth", "10,900 AI credits every month (about 400 AI posts)", "Unused credits roll over", "Priority support", "Cancel any time"]),
 ]
 
 def plan_card(name, price, tag, pop, feats):
@@ -120,8 +118,8 @@ def plan_card(name, price, tag, pop, feats):
     lis = "".join(f"<li>{CHECK}{f}</li>" for f in feats)
     btn = "btn" if pop else "btn ghost"
     return f'''<div class="{cls}">{badge}<h3>{name}</h3><p class="tag">{tag}</p>
-<div class="price"><span class="amt">${price}</span><span class="per">/month</span></div>
-<a class="{btn} btn-block" href="{APP_URL}/auth?plan={'payg' if price == 0 else name.lower()}">{'Start' if price == 0 else 'Choose ' + name}</a>
+<div class="price">{'<span class="amt">$0</span><span class="per"> first month, then $20/month</span>' if name == 'Starter' else f'<span class="amt">${price}</span><span class="per">/month</span>'}</div>
+<a class="{btn} btn-block" href="{APP_URL}/auth?plan={name.lower()}">{'Start free' if name == 'Starter' else 'Choose ' + name}</a>
 <ul>{lis}</ul></div>'''
 
 INDEX = head("Posteeze: your AI social media manager",
@@ -131,11 +129,11 @@ INDEX = head("Posteeze: your AI social media manager",
 <div class="pill"><span class="dot" aria-hidden="true"></span>Now in early access</div>
 <h1>Your AI social media manager, on <em>autopilot</em>.</h1>
 <p class="lead">Posteeze learns your business, researches your industry every day, designs your posts and videos, and publishes them to every channel at the best time. You approve, it does the rest.</p>
-<div class="cta"><a class="btn btn-lg" href="{APP_URL}/auth">Get started</a><a class="btn btn-lg ghost" href="#demo">Watch the demo</a></div>
+<div class="cta"><a class="btn btn-lg" href="{APP_URL}/auth?plan=starter">Start free for a month</a><a class="btn btn-lg ghost" href="#demo">Watch the demo</a></div>
 <ul class="trust">
 <li>{CHECK}Nothing to connect: all AI included</li>
 <li>{CHECK}Set up in 4 simple steps</li>
-<li>{CHECK}Pay as you go from $10, no monthly fee</li>
+<li>{CHECK}First month of posting free, no card needed</li>
 <li>{CHECK}Approve posts on WhatsApp, email or in the app</li>
 </ul>
 </div>
@@ -158,7 +156,7 @@ INDEX = head("Posteeze: your AI social media manager",
 <div>
 <div class="eyebrow">Replace a whole team</div>
 <h2>A full social media team, for a fraction of the cost.</h2>
-<p class="sub">In Dubai, a social media manager, a designer and a video editor together typically cost <strong>$4,000 to $8,000 a month</strong>. Posteeze does the research, design, video, writing and posting, from <strong>$19 a month</strong>.</p>
+<p class="sub">In Dubai, a social media manager, a designer and a video editor together typically cost <strong>$4,000 to $8,000 a month</strong>. Posteeze does the research, design, video, writing and posting, from <strong>$49 a month</strong>. Just need scheduling? Starter is $20 a month, and your first month is free.</p>
 <a class="btn btn-lg" href="#pricing">Compare plans</a>
 </div>
 <div class="vs">
@@ -212,14 +210,15 @@ INDEX = head("Posteeze: your AI social media manager",
 <div>
 <p class="sub">Posteeze uses leading AI models for writing, image and video, including Claude, Higgsfield and Magnific. Claude art-directs every creative, and top image and video models bring it to life. Everything is built in: there are no AI accounts to connect.</p>
 <div class="chips"><span>Claude</span><span>Higgsfield</span><span>Magnific</span><span>OpenAI</span></div>
-<p class="sub small">Prefer working in Claude? Add Posteeze to Claude and run your social media from a chat.</p>
+<p class="sub small">Prefer working in Claude? Add Posteeze to Claude and schedule posts from a chat. Free for your first month.</p>
+<a class="btn ghost" href="{APP_URL}/claude">Add Posteeze to Claude</a>
 </div>
 </div></section>
 
 <section id="pricing"><div class="wrap">
 <div class="eyebrow">Pricing</div>
 <h2>Simple plans, in US dollars.</h2>
-<p class="sub">Everything is included on every option. You only pay for what Posteeze makes: an AI post with its design is about 27 credits ($0.27), a short video about 120 ($1.20). Pay as you go, or save with a monthly plan. 100 credits = $1.</p>
+<p class="sub">Every new business gets its <strong>first month of posting free</strong>, no card needed. Starter is scheduling and posting only. Growth and Pro add AI credits: an AI post with its design is about 27 credits ($0.27), a short video about 120 ($1.20). 100 credits = $1.</p>
 <div class="plans">{''.join(plan_card(*p) for p in PLANS)}</div>
 </div></section>
 
@@ -229,14 +228,14 @@ INDEX = head("Posteeze: your AI social media manager",
 <details open><summary>Does it really post by itself?</summary><p>Yes. Once your plan is set, Posteeze creates and schedules your posts and publishes them on time. You can review each post first, or turn on full autopilot.</p></details>
 <details><summary>How do I approve posts?</summary><p>However you like: a notification in the Posteeze app, an email with an Approve button, or a WhatsApp message with the picture. On WhatsApp just reply OK to approve. Or turn on full autopilot.</p></details>
 <details><summary>Can Posteeze make videos with my own face and voice?</summary><p>Yes, with the AI twin add-on (opening soon). Upload a 1–2 minute video of yourself and Posteeze learns your face, gestures and voice, then writes and makes 30-second talking videos for Reels, TikTok and Shorts. It's $10 one-time, including your first twin video; after that each 30-second twin video is 480 credits ($4.80). You approve every video before it goes out.</p></details>
-<details><summary>How do credits work?</summary><p>100 credits = $1. A post written and art-directed by Claude with a top-model image is about 27 credits, a short motion video about 120 and a cinematic video with sound about 600. Pay as you go, or pick a monthly plan for about 10% more credits. Credits never expire, and scheduling your own posts is always free.</p></details>
-<details><summary>Is there a free trial?</summary><p>No, because every AI post and video has a real cost. Watch the demo above to see exactly what Posteeze makes, and email us if you have questions before you start.</p></details>
+<details><summary>How do credits work?</summary><p>100 credits = $1. A post written and art-directed by Claude with a top-model image is about 27 credits, a short motion video about 120 and a cinematic video with sound about 600. AI credits come with the Growth and Pro plans, unused credits roll over, and you can top up any time. Starter has no AI credits: it is for scheduling and posting your own content.</p></details>
+<details><summary>Is there a free trial?</summary><p>Yes. Every new business gets its first month of scheduling and posting free, no card needed. After that, Starter is $20 a month. AI posts, designs and videos come with Growth and Pro.</p></details>
 <details><summary>How does it know my business?</summary><p>During setup you describe your business, audience, offers and tone. Posteeze turns that into a brand brief and uses it for every idea, design and caption.</p></details>
 <details><summary>What kind of videos can it make?</summary><p>Short motion videos and cinematic clips with sound, sized for Reels, TikTok and YouTube Shorts, on every option.</p></details>
 <details><summary>Do I need to share my social media passwords?</summary><p>No. You connect each account through the network's own official login, and you can disconnect it any time.</p></details>
 <details><summary>Do I need my own AI accounts?</summary><p>No. Posteeze includes all the AI it uses: writing, images, video, voice and research. There is nothing to connect except your social accounts.</p></details>
-<details><summary>Can I use Posteeze from Claude?</summary><p>Yes. Add Posteeze to Claude once, then ask Claude to write, schedule or check your posts in a normal chat.</p></details>
-<details><summary>Can I use Posteeze just to schedule my posts?</summary><p>Yes. Scheduling and publishing your own posts and videos is free on every option. You only use credits when the AI makes something for you.</p></details>
+<details><summary>Can I use Posteeze from Claude?</summary><p>Yes. Add Posteeze to Claude once, then ask Claude to write, schedule or check your posts in a normal chat. Posting from Claude is included in every plan, and free in your first month. <a href=\"https://app.posteeze.com/claude\">Connect Posteeze to Claude</a>.</p></details>
+<details><summary>Can I use Posteeze just to schedule my posts?</summary><p>Yes. That is the Starter plan: $20 a month, and your first month is free. Schedule and publish your own posts and videos to every channel, from the app or from Claude.</p></details>
 <details><summary>What currency do you charge in?</summary><p>All plans are priced and billed in US dollars.</p></details>
 </div>
 </div></section>
@@ -244,7 +243,7 @@ INDEX = head("Posteeze: your AI social media manager",
 <section class="final"><div class="wrap final-box">
 <h2>Put your social media on autopilot today.</h2>
 <p>Set up in 4 steps. Your first posts are ready the same day.</p>
-<div class="cta"><a class="btn btn-lg" href="{APP_URL}/auth">Get started</a><a class="btn btn-lg ghost" href="mailto:{CONTACT}">Talk to us</a></div>
+<div class="cta"><a class="btn btn-lg" href="{APP_URL}/auth?plan=starter">Start free for a month</a><a class="btn btn-lg ghost" href="mailto:{CONTACT}">Talk to us</a></div>
 </div></section>
 
 <div class="sticky-cta" id="sticky-cta"><a class="btn" href="{APP_URL}/auth">Get started</a></div>

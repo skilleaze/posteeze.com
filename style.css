@@ -167,7 +167,7 @@ footer{padding-bottom:110px}
 .flow p{color:var(--muted);margin:0;font-size:15px}
 .chips{display:flex;flex-wrap:wrap;gap:10px}
 .chips span{border:1px solid var(--line);background:var(--panel);border-radius:12px;padding:10px 18px;font-weight:600}
-.plans{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:8px;align-items:stretch}
+.plans{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;max-width:1040px;margin-left:auto;margin-right:auto;margin-top:8px;align-items:stretch}
 .plan{background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:26px 22px;display:flex;flex-direction:column;position:relative}
 .plan.pop{border-color:var(--lime);box-shadow:0 0 0 1px var(--lime),0 24px 60px -30px rgba(198,244,50,.35)}
 .badge{position:absolute;top:-13px;left:22px;background:var(--lime);color:var(--night);font-size:12px;font-weight:700;border-radius:999px;padding:4px 12px}
