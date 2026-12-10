@@ -105,7 +105,7 @@ I_CLOCK = '<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/>'
 
 PLANS = [
   ("Starter", 20, "Schedule and post to all your channels. First month free.", False,
-   ["First month free, no card needed", "Schedule and post to every channel", "Unlimited channels and businesses", "Post from Claude with the Posteeze connector", "Calendar, approvals and WhatsApp alerts", "No AI credits (choose Growth or Pro for AI)", "Cancel any time"]),
+   ["First month free, no card needed", "Schedule and post to every channel", "Unlimited channels and businesses", "Post from Claude with the Posteeze connector", "Calendar, approvals by email and in the app", "No AI credits (choose Growth or Pro for AI)", "Cancel any time"]),
   ("Growth", 49, "Posting plus AI posts, designs and videos on autopilot.", True,
    ["Everything in Starter", "5,400 AI credits every month (about 200 AI posts)", "AI posts, designs and videos on autopilot", "Unused credits roll over", "Extra credit top-ups any time", "Cancel any time"]),
   ("Pro", 99, "For busy brands and agencies.", False,
@@ -134,7 +134,7 @@ INDEX = head("Posteeze: your AI social media manager",
 <li>{CHECK}Nothing to connect: all AI included</li>
 <li>{CHECK}Set up in 4 simple steps</li>
 <li>{CHECK}First month of posting free, no card needed</li>
-<li>{CHECK}Approve posts on WhatsApp, email or in the app</li>
+<li>{CHECK}Approve posts by email or in the app</li>
 </ul>
 </div>
 {MOCKUP}
@@ -181,7 +181,7 @@ INDEX = head("Posteeze: your AI social media manager",
 <li><span class="n">1</span><h3>Pick your channels</h3><p>Choose where you post: Instagram, TikTok, LinkedIn, Facebook, YouTube and more.</p></li>
 <li><span class="n">2</span><h3>Connect them</h3><p>Sign in through each network's official login. We never see your passwords.</p></li>
 <li><span class="n">3</span><h3>Tell the AI about your business</h3><p>Your products, audience, tone and goals. It becomes your brand brief.</p></li>
-<li><span class="n">4</span><h3>Choose your plan and go</h3><p>Pick posts per month and where you approve them: the app, email or WhatsApp. Then it plans, designs and schedules.</p></li>
+<li><span class="n">4</span><h3>Choose your plan and go</h3><p>Pick posts per month and where you approve them: the app or email. Then it plans, designs and schedules.</p></li>
 </ol>
 <div class="cta center"><a class="btn btn-lg" href="{APP_URL}/auth">Get started</a></div>
 </div></section>
@@ -197,7 +197,7 @@ INDEX = head("Posteeze: your AI social media manager",
 <div class="card">{ICON(I_PEN)}<h3>Writes every caption</h3><p>Platform-ready captions and hashtags in your brand's voice, for every post.</p></div>
 <div class="card">{ICON(I_CLOCK)}<h3>Posts at the best time</h3><p>Publishes everywhere at once, at the times your audience is most active.</p></div>
 <div class="card">{ICON(I_CHART)}<h3>Learns what works</h3><p>Tracks reach and engagement, spots what goes viral and does more of it.</p></div>
-<div class="card">{ICON(I_CHECK)}<h3>Approve from anywhere</h3><p>Get each post in the app, by email or on WhatsApp and approve with one tap. Or let it run on full autopilot.</p></div>
+<div class="card">{ICON(I_CHECK)}<h3>Approve from anywhere</h3><p>Get each post in the app or by email and approve with one tap, or ask for a change and AI redoes it. Or let it run on full autopilot.</p></div>
 <div class="card">{ICON(I_TEAM)}<h3>Runs many brands</h3><p>Each brand gets its own brief, channels, calendar and approvals.</p></div>
 </div>
 </div></section>
@@ -226,7 +226,7 @@ INDEX = head("Posteeze: your AI social media manager",
 <div><div class="eyebrow">FAQ</div><h2>Questions, answered.</h2></div>
 <div class="faq">
 <details open><summary>Does it really post by itself?</summary><p>Yes. Once your plan is set, Posteeze creates and schedules your posts and publishes them on time. You can review each post first, or turn on full autopilot.</p></details>
-<details><summary>How do I approve posts?</summary><p>However you like: a notification in the Posteeze app, an email with an Approve button, or a WhatsApp message with the picture. On WhatsApp just reply OK to approve. Or turn on full autopilot.</p></details>
+<details><summary>How do I approve posts?</summary><p>However you like: a notification in the Posteeze app, or an email with each post and its picture. Tap Approve, or tap Ask for a change, type what you want, and AI redoes it. Or turn on full autopilot.</p></details>
 <details><summary>Can Posteeze make videos with my own face and voice?</summary><p>Yes, with the AI twin add-on (opening soon). Upload a 1–2 minute video of yourself and Posteeze learns your face, gestures and voice, then writes and makes 30-second talking videos for Reels, TikTok and Shorts. It's $10 one-time, including your first twin video; after that each 30-second twin video is 480 credits ($4.80). You approve every video before it goes out.</p></details>
 <details><summary>How do credits work?</summary><p>100 credits = $1. A post written and art-directed by Claude with a top-model image is about 27 credits, a short motion video about 120 and a cinematic video with sound about 600. AI credits come with the Growth and Pro plans, unused credits roll over, and you can top up any time. Starter has no AI credits: it is for scheduling and posting your own content.</p></details>
 <details><summary>Is there a free trial?</summary><p>Yes. Every new business gets its first month of scheduling and posting free, no card needed. After that, Starter is $20 a month. AI posts, designs and videos come with Growth and Pro.</p></details>
