@@ -5,9 +5,9 @@ import pathlib, shutil
 APP_URL = "https://app.posteeze.com"
 SITE_URL = "https://posteeze.com"
 CONTACT = "support@posteeze.com"
-COMPANY = "[Company legal name]"          # fill in before submitting app reviews
-ADDRESS = "[Registered address], Dubai, United Arab Emirates"
-UPDATED = "29 November 2026"
+COMPANY = "Skilleaze Global LLP"
+ADDRESS = "1-260, Vidyapura House, Kabaka, Puttur, Dakshina Kannada 574220, Karnataka, India"
+UPDATED = "17 December 2026"
 
 OUT = pathlib.Path(__file__).parent / "public"
 
@@ -55,7 +55,7 @@ def head(title, desc, path=""):
 
 FOOT = f"""</main>
 <footer><div class="wrap row">
-<div>&copy; 2026 Posteeze. All rights reserved.</div>
+<div>&copy; 2026 Posteeze, a product of <a href="https://skilleaze.com">Skilleaze Global LLP</a>. All rights reserved.</div>
 <nav><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="/data-deletion">Data deletion</a><a href="mailto:{CONTACT}">{CONTACT}</a></nav>
 </div></footer>
 </body>
@@ -319,7 +319,7 @@ CLAUDE_DOC = doc("claude", "Posteeze for Claude", "Schedule and publish social m
 
 
 PRIVACY = doc("privacy", "Privacy Policy", "How Posteeze collects, uses and protects your data.", f"""
-<p>This policy explains how {COMPANY} ("Posteeze", "we", "us"), {ADDRESS}, handles personal data when you use the Posteeze website and app (the "Service"). Contact us at <a href="mailto:{CONTACT}">{CONTACT}</a>.</p>
+<p>This policy explains how {COMPANY}, a limited liability partnership registered in India at {ADDRESS} ("Posteeze", "we", "us"), handles personal data when you use the Posteeze website and app (the "Service"). Contact us at <a href="mailto:{CONTACT}">{CONTACT}</a>.</p>
 
 <h2>What we collect</h2>
 <ul>
@@ -383,7 +383,7 @@ PRIVACY = doc("privacy", "Privacy Policy", "How Posteeze collects, uses and prot
 """)
 
 TERMS = doc("terms", "Terms of Service", "The terms that govern your use of Posteeze.", f"""
-<p>These terms are an agreement between you and {COMPANY} ("Posteeze", "we"), {ADDRESS}. By creating an account or using the Service you accept them.</p>
+<p>These terms are an agreement between you and {COMPANY}, a limited liability partnership registered in India at {ADDRESS} ("Posteeze", "we"). By creating an account or using the Service you accept them.</p>
 
 <h2>The Service</h2>
 <p>Posteeze lets you plan, create, schedule and publish content to social media accounts you connect, and view analytics for them.</p>
@@ -417,7 +417,7 @@ TERMS = doc("terms", "Terms of Service", "The terms that govern your use of Post
 <p>To the extent the law allows, the Service is provided "as is", and we are not liable for indirect or consequential losses, or for posts that fail or are delayed because of a third-party platform.</p>
 
 <h2>Governing law</h2>
-<p>These terms are governed by the laws of the United Arab Emirates as applied in the Emirate of Dubai.</p>
+<p>These terms are governed by the laws of India, and the courts of Karnataka have jurisdiction.</p>
 
 <h2>Contact</h2>
 <p><a href="mailto:{CONTACT}">{CONTACT}</a></p>
