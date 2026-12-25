@@ -519,6 +519,8 @@ if __name__ == "__main__":
     (OUT / "site.webmanifest").write_text(MANIFEST)
     # Google Search Console ownership file; keep it, or verification is lost.
     (OUT / "googlefa2d30d6b13406ab.html").write_text("google-site-verification: googlefa2d30d6b13406ab.html")
+    # Search Console file for the muneezahmed.com@gmail.com account (www property); keep it too.
+    (OUT / "googlef8a61d87548dca46.html").write_text("google-site-verification: googlef8a61d87548dca46.html")
     (OUT / "robots.txt").write_text(ROBOTS + f"Sitemap: {SITE_URL}/sitemap.xml\n")
     (OUT / "llms.txt").write_text(LLMS)
     # IndexNow key file (Bing): keep it, it proves we own the site.
