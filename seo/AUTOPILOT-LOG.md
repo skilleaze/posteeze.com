@@ -46,6 +46,9 @@ Each run reads `seo/AUTOPILOT.md` (the rules) and this file, then adds three lin
 | There's An AI For That | - | Not found, awaiting yes | 26 Dec 2026 |
 
 ## Runs
+- 2026-12-26 Sat (Dubai) health: home, robots.txt, 3 sitemaps, /dubai/ai-social-media-manager/, a guide, /about/ and llms.txt all 200; build clean (129 pages, no changes from rebuild).
+- 2026-12-26 Sat AI search: added a 60 word direct answer to the top of /services/social-media-scheduler/ (optional `answer` field in services.mjs, shown on service hub pages only); 1 page changed; checks passed (unique titles and descriptions, one H1, no placeholders, no broken links, phone and desktop look fine); live and sent by IndexNow (200). The other 11 service pages still need a direct answer, one per Saturday.
+- 2026-12-26 Sat facts: name, plans ($20/$49/$99), free first month, email and company are the same on home, /about/ and llms.txt. Listings: no follow up possible, all still wait for Muneez's yes on the listing text.
 - 2026-12-26 setup: applied posteeze-seo-ready.patch on main; switched every page to the www address; added home page data (Organization, WebSite, SoftwareApplication), /about facts page, llms.txt, robots.txt rules for AI search bots, IndexNow key.
 - 2026-12-26 setup: published 117 city and service pages (WAVE 1) and 4 First guides; checks passed (129 pages, unique titles and descriptions, one H1 each, no placeholders, no broken links).
 - 2026-12-26 setup: Search Console property added and verified, 3 sitemaps submitted (main and cities read OK), indexing requested for 5 pages; IndexNow sent 128 addresses (202).
