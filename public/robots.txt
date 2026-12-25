@@ -1,5 +1,32 @@
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
 User-agent: *
 Allow: /
-Sitemap: https://posteeze.com/sitemap.xml
-Sitemap: https://posteeze.com/sitemap-cities.xml
-Sitemap: https://posteeze.com/sitemap-guides.xml
+Sitemap: https://www.posteeze.com/sitemap.xml
+Sitemap: https://www.posteeze.com/sitemap-cities.xml
+Sitemap: https://www.posteeze.com/sitemap-guides.xml

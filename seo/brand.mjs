@@ -2,7 +2,7 @@
 const fill = (t, c, l = "") => t.replace(/\{c\}/g, c.name).replace(/\{l\}/g, l);
 export const B = {
  "name": "Posteeze",
- "site": "https://posteeze.com",
+ "site": "https://www.posteeze.com",
  "out": "public",
  "mode": "folder",
  "theme": "#121417",

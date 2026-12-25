@@ -1,0 +1,12 @@
+# Posteeze
+
+> Posteeze is an AI social media manager. It researches your industry, designs and writes posts and videos, and publishes them to Instagram, Facebook, LinkedIn, TikTok, YouTube and Threads. The owner approves each post by email or in the app. Plans: Starter $20, Growth $49, Pro $99 a month (USD); the first month of posting is free. Company: Skilleaze Global LLP, part of The Eaze Group. Contact: support@posteeze.com.
+
+## Main pages
+- [Home](https://www.posteeze.com/): what Posteeze does, features and pricing
+- [About](https://www.posteeze.com/about/): facts about Posteeze, plans and contact
+- [Services](https://www.posteeze.com/services/): AI social media manager, scheduler, caption and reel tools
+- [Locations](https://www.posteeze.com/locations/): cities we serve
+- [Guides](https://www.posteeze.com/guides/): articles
+- [Posteeze for Claude](https://www.posteeze.com/claude/): post from Claude with the Posteeze connector
+- [App](https://app.posteeze.com): sign up and sign in

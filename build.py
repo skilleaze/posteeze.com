@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """Builds the static posteeze.com pages into ./public. Edit the content here, then run it."""
-import pathlib, shutil, subprocess
+import json, pathlib, shutil, subprocess
 
 APP_URL = "https://app.posteeze.com"
-SITE_URL = "https://posteeze.com"
+SITE_URL = "https://www.posteeze.com"  # the address the live site answers on
 CONTACT = "support@posteeze.com"
 COMPANY = "Skilleaze Global LLP"
 ADDRESS = "1-260, Vidyapura House, Kabaka, Puttur, Dakshina Kannada 574220, Karnataka, India"
@@ -12,7 +12,8 @@ UPDATED = "17 December 2026"
 OUT = pathlib.Path(__file__).parent / "public"
 
 
-def head(title, desc, path=""):
+def head(title, desc, path="", ld=""):
+    canon = f"{SITE_URL}/{path}/" if path else f"{SITE_URL}/"
     return f"""<!doctype html>
 <html lang="en">
 <head>
@@ -20,7 +21,7 @@ def head(title, desc, path=""):
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{title}</title>
 <meta name="description" content="{desc}">
-<link rel="canonical" href="{SITE_URL}/{path}">
+<link rel="canonical" href="{canon}">
 <link rel="icon" href="/assets/favicon.ico" sizes="any">
 <link rel="icon" type="image/svg+xml" href="/assets/icon.svg">
 <link rel="apple-touch-icon" href="/assets/icon-180.png">
@@ -30,7 +31,7 @@ def head(title, desc, path=""):
 <meta property="og:site_name" content="Posteeze">
 <meta property="og:title" content="{title}">
 <meta property="og:description" content="{desc}">
-<meta property="og:url" content="{SITE_URL}/{path}">
+<meta property="og:url" content="{canon}">
 <meta property="og:image" content="{SITE_URL}/assets/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -43,7 +44,7 @@ def head(title, desc, path=""):
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/style.css">
-</head>
+{ld}</head>
 <body>
 <header><div class="wrap nav">
 <a href="/" aria-label="Posteeze home"><img src="/assets/logo-text-dark.svg" alt="Posteeze" width="170" height="30"></a>
@@ -56,7 +57,7 @@ def head(title, desc, path=""):
 FOOT = f"""</main>
 <footer><div class="wrap row">
 <div>&copy; 2026 Posteeze, a product of <a href="https://skilleaze.com">Skilleaze Global LLP</a>. All rights reserved.</div>
-<nav><a href="/guides/">Guides</a><a href="/locations/">Locations</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="/data-deletion">Data deletion</a><a href="mailto:{CONTACT}">{CONTACT}</a></nav>
+<nav><a href="/about/">About</a><a href="/guides/">Guides</a><a href="/locations/">Locations</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="/data-deletion">Data deletion</a><a href="mailto:{CONTACT}">{CONTACT}</a></nav>
 </div></footer>
 </body>
 </html>
@@ -122,8 +123,19 @@ def plan_card(name, price, tag, pop, feats):
 <a class="{btn} btn-block" href="{APP_URL}/auth?plan={name.lower()}">{'Start free' if name == 'Starter' else 'Choose ' + name}</a>
 <ul>{lis}</ul></div>'''
 
+HOME_LD = '<script type="application/ld+json">' + json.dumps({"@context": "https://schema.org", "@graph": [
+    {"@type": "Organization", "@id": f"{SITE_URL}/#organization", "name": "Posteeze", "url": f"{SITE_URL}/",
+     "logo": f"{SITE_URL}/assets/icon-512.png", "email": CONTACT,
+     "description": "Posteeze is an AI social media manager that researches, designs, writes and posts for a business, with the owner approving.",
+     "parentOrganization": {"@type": "Organization", "name": "Skilleaze Global LLP", "url": "https://www.skilleaze.com/"}},
+    {"@type": "WebSite", "@id": f"{SITE_URL}/#website", "url": f"{SITE_URL}/", "name": "Posteeze", "publisher": {"@id": f"{SITE_URL}/#organization"}},
+    {"@type": "SoftwareApplication", "name": "Posteeze", "url": "https://app.posteeze.com", "applicationCategory": "BusinessApplication",
+     "operatingSystem": "Web", "publisher": {"@id": f"{SITE_URL}/#organization"},
+     "offers": [{"@type": "Offer", "name": n, "price": str(v), "priceCurrency": "USD"} for n, v in [("Starter", 20), ("Growth", 49), ("Pro", 99)]]},
+]}) + "</script>\n"
+
 INDEX = head("Posteeze: your AI social media manager",
-             "Posteeze learns your business, researches your industry, designs posts and videos, and publishes to every channel on autopilot.") + f"""
+             "Posteeze learns your business, researches your industry, designs posts and videos, and publishes to every channel on autopilot.", ld=HOME_LD) + f"""
 <section class="hero"><div class="wrap hero-grid">
 <div class="hero-copy">
 <div class="pill"><span class="dot" aria-hidden="true"></span>Now in early access</div>
@@ -440,6 +452,42 @@ DELETION = doc("data-deletion", "Data Deletion", "How to delete your Posteeze da
 <p>If you remove Posteeze from your Facebook or Instagram settings, we delete the data we received through that connection. To check the status of a request, email <a href="mailto:{CONTACT}">{CONTACT}</a>.</p>
 """)
 
+ABOUT = doc("about", "About Posteeze", "Posteeze is an AI social media manager by Skilleaze Global LLP. What it does, who it is for, plans and how to reach us.", f"""
+<p><strong>Posteeze is an AI social media manager: it researches your industry, designs and writes posts and videos, and publishes them to your channels, and you approve each post first.</strong></p>
+<h2>What it does</h2>
+<p>Posteeze learns your business from your website and brand, plans posts for the month, designs images and videos, writes captions for each network and publishes at the right time. You approve posts by email or in the app. WhatsApp approvals are coming soon.</p>
+<h2>Who it is for</h2>
+<p>Business owners, shops, agencies and service businesses that want regular, on-brand social media without doing it all by hand. It works online, for businesses anywhere.</p>
+<h2>Channels</h2>
+<p>Instagram, Facebook, LinkedIn, TikTok, YouTube, Threads and more, connected through each network's official login.</p>
+<h2>Plans</h2>
+<p>Prices are in US dollars: Starter $20 a month, Growth $49 a month and Pro $99 a month. The first month of posting is free, and no card is needed. See <a href="/#pricing">pricing</a>.</p>
+<h2>Who runs it</h2>
+<p>Posteeze is a product of <a href="https://www.skilleaze.com/">Skilleaze Global LLP</a>, a limited liability partnership registered in India, and part of <a href="https://www.theeazegroup.com/">The Eaze Group</a>.</p>
+<h2>How to start and contact us</h2>
+<p>Start at <a href="{APP_URL}">app.posteeze.com</a>. Email <a href="mailto:{CONTACT}">{CONTACT}</a>.</p>
+<h2>Quick facts</h2>
+<ul><li>Name: Posteeze</li><li>Type: AI social media manager (web app)</li><li>Website: www.posteeze.com</li><li>App: app.posteeze.com</li><li>Company: Skilleaze Global LLP</li><li>Group: The Eaze Group</li><li>Email: {CONTACT}</li><li>Plans: Starter $20, Growth $49, Pro $99 a month; first month of posting free</li></ul>
+""")
+
+LLMS = f"""# Posteeze
+
+> Posteeze is an AI social media manager. It researches your industry, designs and writes posts and videos, and publishes them to Instagram, Facebook, LinkedIn, TikTok, YouTube and Threads. The owner approves each post by email or in the app. Plans: Starter $20, Growth $49, Pro $99 a month (USD); the first month of posting is free. Company: Skilleaze Global LLP, part of The Eaze Group. Contact: {CONTACT}.
+
+## Main pages
+- [Home]({SITE_URL}/): what Posteeze does, features and pricing
+- [About]({SITE_URL}/about/): facts about Posteeze, plans and contact
+- [Services]({SITE_URL}/services/): AI social media manager, scheduler, caption and reel tools
+- [Locations]({SITE_URL}/locations/): cities we serve
+- [Guides]({SITE_URL}/guides/): articles
+- [Posteeze for Claude]({SITE_URL}/claude/): post from Claude with the Posteeze connector
+- [App](https://app.posteeze.com): sign up and sign in
+"""
+
+ROBOTS = "".join(f"User-agent: {b}\nAllow: /\n\n" for b in ["Googlebot", "Bingbot", "OAI-SearchBot", "ChatGPT-User", "GPTBot", "Claude-SearchBot", "Claude-User", "ClaudeBot", "PerplexityBot"]) + "User-agent: *\nAllow: /\n"
+
+INDEXNOW_KEY = "8934a67ea7f313a254936ac1d4155917"
+
 MANIFEST = """{
   "name": "Posteeze",
   "short_name": "Posteeze",
@@ -465,15 +513,18 @@ if __name__ == "__main__":
     shutil.copy(root / "style.css", OUT / "style.css")
     shutil.copy(root / "assets" / "favicon.ico", OUT / "favicon.ico")
     (OUT / "index.html").write_text(INDEX)
-    for name, html in [("privacy", PRIVACY), ("terms", TERMS), ("data-deletion", DELETION), ("claude", CLAUDE_DOC)]:
+    for name, html in [("privacy", PRIVACY), ("terms", TERMS), ("data-deletion", DELETION), ("claude", CLAUDE_DOC), ("about", ABOUT)]:
         (OUT / name).mkdir()
         (OUT / name / "index.html").write_text(html)
     (OUT / "site.webmanifest").write_text(MANIFEST)
     # Google Search Console ownership file; keep it, or verification is lost.
     (OUT / "googlefa2d30d6b13406ab.html").write_text("google-site-verification: googlefa2d30d6b13406ab.html")
-    (OUT / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {SITE_URL}/sitemap.xml\n")
+    (OUT / "robots.txt").write_text(ROBOTS + f"Sitemap: {SITE_URL}/sitemap.xml\n")
+    (OUT / "llms.txt").write_text(LLMS)
+    # IndexNow key file (Bing): keep it, it proves we own the site.
+    (OUT / f"{INDEXNOW_KEY}.txt").write_text(INDEXNOW_KEY)
     (OUT / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
-        + "".join(f"<url><loc>{SITE_URL}/{p}</loc></url>" for p in ["", "privacy", "terms", "data-deletion", "claude"]) + "</urlset>\n")
+        + "".join(f"<url><loc>{SITE_URL}/{p + '/' if p else ''}</loc></url>" for p in ["", "about", "privacy", "terms", "data-deletion", "claude"]) + "</urlset>\n")
     print("built", sorted(str(p.relative_to(OUT)) for p in OUT.rglob("*.html")))
     # City and service pages (see seo/)
     subprocess.run(["node", str(root / "seo" / "build.mjs")], check=True)
