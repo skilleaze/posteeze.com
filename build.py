@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Builds the static posteeze.com pages into ./public. Edit the content here, then run it."""
-import pathlib, shutil
+import pathlib, shutil, subprocess
 
 APP_URL = "https://app.posteeze.com"
 SITE_URL = "https://posteeze.com"
@@ -56,7 +56,7 @@ def head(title, desc, path=""):
 FOOT = f"""</main>
 <footer><div class="wrap row">
 <div>&copy; 2026 Posteeze, a product of <a href="https://skilleaze.com">Skilleaze Global LLP</a>. All rights reserved.</div>
-<nav><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="/data-deletion">Data deletion</a><a href="mailto:{CONTACT}">{CONTACT}</a></nav>
+<nav><a href="/guides/">Guides</a><a href="/locations/">Locations</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="/data-deletion">Data deletion</a><a href="mailto:{CONTACT}">{CONTACT}</a></nav>
 </div></footer>
 </body>
 </html>
@@ -475,3 +475,5 @@ if __name__ == "__main__":
     (OUT / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
         + "".join(f"<url><loc>{SITE_URL}/{p}</loc></url>" for p in ["", "privacy", "terms", "data-deletion", "claude"]) + "</urlset>\n")
     print("built", sorted(str(p.relative_to(OUT)) for p in OUT.rglob("*.html")))
+    # City and service pages (see seo/)
+    subprocess.run(["node", str(root / "seo" / "build.mjs")], check=True)

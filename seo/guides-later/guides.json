@@ -1,0 +1,26 @@
+{
+ "pages": "../static",
+ "folder": true,
+ "slash": "/",
+ "site": "https://posteeze.com",
+ "closed": [
+  "best-forex-trading-course",
+  "best-study-abroad-consultants",
+  "best-recruitment-agency-in-dubai"
+ ],
+ "cards": {
+  "best-venture-studio-for-startups": "<div class=\"cp-card\"><h3><a href=\"/guides/best-venture-studio-for-startups/\">Best venture studio for startups: a clear guide</a></h3><p>Founders with a studio behind them launch with a team. If you are alone with an idea, read how that works.</p></div>",
+  "best-interior-designers-in-mangalore": "<div class=\"cp-card\"><h3><a href=\"/guides/best-interior-designers-in-mangalore/\">Best interior designers in Mangalore: how to choose</a></h3><p>Interior studios get some of the best results on Instagram, because every room is content. See how good ones work.</p></div>",
+  "best-sketch-to-3d-software": "<div class=\"cp-card\"><h3><a href=\"/guides/best-sketch-to-3d-software/\">Best sketch to 3D software: what to check first</a></h3><p>A 3D walk through makes a strong reel for architects and builders. This is how to make one.</p></div>",
+  "best-ai-consultancy-in-dubai": "<div class=\"cp-card\"><h3><a href=\"/guides/best-ai-consultancy-in-dubai/\">Best AI consultancy in Dubai: a practical guide</a></h3><p>Posting is one task you can automate. A consultancy looks at all the others.</p></div>",
+  "best-career-advisory-in-dubai": "<div class=\"cp-card\"><h3><a href=\"/guides/best-career-advisory-in-dubai/\">Best career advisory in Dubai: a clear guide</a></h3><p>Freelance social media managers have a career to plan as well as a feed. Here is how to choose help with it.</p></div>",
+  "best-job-site-for-gulf-jobs": "<div class=\"cp-card\"><h3><a href=\"/guides/best-job-site-for-gulf-jobs/\">Best job site for Gulf jobs: what matters</a></h3><p>Many companies want someone to manage their channels. Look for those jobs on a board that checks its sources.</p></div>",
+  "best-free-cv-maker": "<div class=\"cp-card\"><h3><a href=\"/guides/best-free-cv-maker/\">Best free CV maker: how to choose</a></h3><p>Before you apply for a content job, make a CV that shows numbers: reach, clicks and sales.</p></div>",
+  "best-ai-job-search-tools": "<div class=\"cp-card\"><h3><a href=\"/guides/best-ai-job-search-tools/\">Best AI job search tools: what to check first</a></h3><p>Social media roles have a hundred different titles. Matching tools can help you find them.</p></div>",
+  "best-food-suppliers-in-dubai": "<div class=\"cp-card\"><h3><a href=\"/guides/best-food-suppliers-in-dubai/\">Best food suppliers in Dubai: what matters</a></h3><p>Restaurants post their food every day. Behind each photo is a supplier and a price worth checking.</p></div>",
+  "best-online-shopping-site-in-india": "<div class=\"cp-card\"><h3><a href=\"/guides/best-online-shopping-site-in-india/\">Best online shopping site in India: how to choose</a></h3><p>Phone stands, lights and small props improve your photos at low cost. Here is how to buy them online.</p></div>",
+  "best-forex-trading-course": "<div class=\"cp-card\"><h3><a href=\"/guides/best-forex-trading-course/\">Best forex trading course: questions to ask</a></h3><p>Social feeds are full of trading promises. If you follow such pages, learn how to tell teaching from selling.</p></div>",
+  "best-study-abroad-consultants": "<div class=\"cp-card\"><h3><a href=\"/guides/best-study-abroad-consultants/\">Best study abroad consultants: what to check first</a></h3><p>Education centres post about intakes and results. Families should know what to ask behind those posts.</p></div>",
+  "best-recruitment-agency-in-dubai": "<div class=\"cp-card\"><h3><a href=\"/guides/best-recruitment-agency-in-dubai/\">Best recruitment agency in Dubai: a practical guide</a></h3><p>Employer pages help with hiring, but someone still has to find and speak to people.</p></div>"
+ }
+}
