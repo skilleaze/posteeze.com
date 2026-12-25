@@ -1,0 +1,51 @@
+# Posteeze SEO autopilot log
+
+Each run reads `seo/AUTOPILOT.md` (the rules) and this file, then adds three lines under "Runs". Newest run at the top. Never write passwords, keys or customer details here.
+
+## Needs Muneez
+- Bing Webmaster Tools: sign in at bing.com/webmasters (Google account muneezahmed.com@gmail.com), then Claude imports the site from Google Search Console.
+- Business listings: approve the listing text and the site list (sent in chat on 26 Dec 2026). No listing is created before a yes.
+- Social media autopilot for the Posteeze brand: Posteeze has no business of its own in app.posteeze.com and no connected Posteeze social accounts. Add a "Posteeze" business and connect its accounts, then Claude plans the first week for approval.
+- Questions from section 10 of AUTOPILOT.md (prices still right? comparison pages? countries after batch 1? real client results?).
+
+## Needs browser (do when Muneez is at the computer, about once a week)
+- Search Console: re-check /sitemap-guides.xml (first try said "Couldn't fetch", the file itself answers 200).
+- Bing: import from Google Search Console, check sitemaps.
+
+## Setup facts
+- Live address: https://www.posteeze.com/ (posteeze.com redirects to www). Canonicals, sitemaps and page data use www.
+- Hosting: Railway serves `public/`, built by `python3 build.py` (it also runs `node seo/build.mjs`). Pushing `main` publishes.
+- Commit author: Muneez Ahmed <326057624+skilleaze@users.noreply.github.com>.
+- Search Console: URL property https://www.posteeze.com/ in Google account muneezahmed.com@gmail.com, verified with public file googlef8a61d87548dca46.html (keep it, and keep googlefa2d30d6b13406ab.html).
+- IndexNow: key file in the site root; after each publish run `node seo/indexnow.mjs <changed paths>` (or with no paths to send all sitemaps).
+- Pages: WAVE 1 (8 cities: Puttur, Mangalore, Udupi, Kochi, Bangalore, Dubai, Abu Dhabi, Sharjah), 12 services, 117 city pages, 4 First guides, /about facts page, llms.txt.
+- Last group opened: 26 Dec 2026 (WAVE 1). Next growth test: Monday 11 Jan 2027 at the earliest (two weeks).
+
+## AI search test questions (ask monthly in ChatGPT, Claude, Gemini, Copilot, Perplexity)
+- What is the best AI social media manager?
+- What is a good Metricool alternative?
+- What is Posteeze?
+
+| Month | Assistant | Named? | Sites quoted |
+|---|---|---|---|
+
+## Listings
+| Site | Address | Status | Last checked |
+|---|---|---|---|
+| Google Business Profile | - | Skip (online only) | 26 Dec 2026 |
+| Bing Places / Apple Business | - | Skip (online only) | 26 Dec 2026 |
+| LinkedIn company page | - | Not found, awaiting yes | 26 Dec 2026 |
+| Facebook page | - | Not found, awaiting yes | 26 Dec 2026 |
+| Crunchbase | - | Not found, awaiting yes | 26 Dec 2026 |
+| Trustpilot | - | Not found, awaiting yes | 26 Dec 2026 |
+| Product Hunt | - | Not found, awaiting yes | 26 Dec 2026 |
+| G2 | - | Not found, awaiting yes | 26 Dec 2026 |
+| Capterra | - | Not found, awaiting yes | 26 Dec 2026 |
+| AlternativeTo | - | Not found, awaiting yes | 26 Dec 2026 |
+| SaaSHub | - | Not found, awaiting yes | 26 Dec 2026 |
+| There's An AI For That | - | Not found, awaiting yes | 26 Dec 2026 |
+
+## Runs
+- 2026-12-26 setup: applied posteeze-seo-ready.patch on main; switched every page to the www address; added home page data (Organization, WebSite, SoftwareApplication), /about facts page, llms.txt, robots.txt rules for AI search bots, IndexNow key.
+- 2026-12-26 setup: published 117 city and service pages (WAVE 1) and 4 First guides; checks passed (129 pages, unique titles and descriptions, one H1 each, no placeholders, no broken links).
+- 2026-12-26 setup: Search Console property added and verified, 3 sitemaps submitted (main and cities read OK), indexing requested for 5 pages; IndexNow sent 128 addresses (202).

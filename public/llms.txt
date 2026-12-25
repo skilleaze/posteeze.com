@@ -5,7 +5,10 @@
 ## Main pages
 - [Home](https://www.posteeze.com/): what Posteeze does, features and pricing
 - [About](https://www.posteeze.com/about/): facts about Posteeze, plans and contact
-- [Services](https://www.posteeze.com/services/): AI social media manager, scheduler, caption and reel tools
+- [AI social media manager](https://www.posteeze.com/services/ai-social-media-manager/)
+- [Social media scheduler](https://www.posteeze.com/services/social-media-scheduler/)
+- [AI caption generator](https://www.posteeze.com/services/ai-caption-generator/)
+- [Instagram post scheduler](https://www.posteeze.com/services/instagram-post-scheduler/)
 - [Locations](https://www.posteeze.com/locations/): cities we serve
 - [Guides](https://www.posteeze.com/guides/): articles
 - [Posteeze for Claude](https://www.posteeze.com/claude/): post from Claude with the Posteeze connector

@@ -477,7 +477,10 @@ LLMS = f"""# Posteeze
 ## Main pages
 - [Home]({SITE_URL}/): what Posteeze does, features and pricing
 - [About]({SITE_URL}/about/): facts about Posteeze, plans and contact
-- [Services]({SITE_URL}/services/): AI social media manager, scheduler, caption and reel tools
+- [AI social media manager]({SITE_URL}/services/ai-social-media-manager/)
+- [Social media scheduler]({SITE_URL}/services/social-media-scheduler/)
+- [AI caption generator]({SITE_URL}/services/ai-caption-generator/)
+- [Instagram post scheduler]({SITE_URL}/services/instagram-post-scheduler/)
 - [Locations]({SITE_URL}/locations/): cities we serve
 - [Guides]({SITE_URL}/guides/): articles
 - [Posteeze for Claude]({SITE_URL}/claude/): post from Claude with the Posteeze connector
