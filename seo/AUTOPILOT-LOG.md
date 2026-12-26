@@ -46,6 +46,9 @@ Each run reads `seo/AUTOPILOT.md` (the rules) and this file, then adds three lin
 | There's An AI For That | - | Not found, awaiting yes | 26 Dec 2026 |
 
 ## Runs
+- 2026-12-26 Sat 06:00 (Dubai, scheduled run) health: home, robots.txt (lists 3 sitemaps), 3 sitemaps, /dubai/ai-social-media-manager/, /guides/best-ai-video-generator/, /services/social-media-scheduler/, /about/ and llms.txt all 200; build clean (117 city and service pages, 8 cities, 12 services); the direct answer from the earlier run is live.
+- 2026-12-26 Sat 06:00 job: no change needed. Saturday's AI search job was already done today by the 01:21 setup run (one direct answer per Saturday); rebuild only changed sitemap dates, which were not published. 0 pages changed, nothing sent to IndexNow.
+- 2026-12-26 Sat 06:00 facts and listings: no new facts to check since the earlier run; listings still wait for Muneez's yes. Next Saturday: direct answer for the next service page (social-media-management-tool or ai-social-media-manager).
 - 2026-12-26 Sat (Dubai) health: home, robots.txt, 3 sitemaps, /dubai/ai-social-media-manager/, a guide, /about/ and llms.txt all 200; build clean (129 pages, no changes from rebuild).
 - 2026-12-26 Sat AI search: added a 60 word direct answer to the top of /services/social-media-scheduler/ (optional `answer` field in services.mjs, shown on service hub pages only); 1 page changed; checks passed (unique titles and descriptions, one H1, no placeholders, no broken links, phone and desktop look fine); live and sent by IndexNow (200). The other 11 service pages still need a direct answer, one per Saturday.
 - 2026-12-26 Sat facts: name, plans ($20/$49/$99), free first month, email and company are the same on home, /about/ and llms.txt. Listings: no follow up possible, all still wait for Muneez's yes on the listing text.
