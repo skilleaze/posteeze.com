@@ -5,7 +5,7 @@ Each run reads `seo/AUTOPILOT.md` (the rules) and this file, then adds three lin
 ## Needs Muneez
 - Bing Webmaster Tools: sign in at bing.com/webmasters (Google account muneezahmed.com@gmail.com), then Claude imports the site from Google Search Console.
 - Business listings: approve the listing text and the site list (sent in chat on 26 Dec 2026). No listing is created before a yes.
-- Social media autopilot for the Posteeze brand: Posteeze has no business of its own in app.posteeze.com and no connected Posteeze social accounts. Add a "Posteeze" business and connect its accounts, then Claude plans the first week for approval.
+- Social media autopilot for the Posteeze brand: still no "Posteeze" business in app.posteeze.com (checked 27 Dec 2026). Add it and connect its accounts. The first week of posts is drafted for your yes in seo/social-drafts/2026-12-28-week.md.
 - Questions from section 10 of AUTOPILOT.md (prices still right? comparison pages? countries after batch 1? real client results?).
 
 ## Needs browser (do when Muneez is at the computer, about once a week)
@@ -46,6 +46,9 @@ Each run reads `seo/AUTOPILOT.md` (the rules) and this file, then adds three lin
 | There's An AI For That | - | Not found, awaiting yes | 26 Dec 2026 |
 
 ## Runs
+- 2026-12-27 Sun 06:00 (Dubai, scheduled run) health: home, robots.txt (3 sitemaps), 3 sitemaps, /mangalore/social-media-scheduler/, /guides/best-whatsapp-chatbot-for-business/, /services/social-media-scheduler/, /about/ and llms.txt all 200; build clean (117 city and service pages, 8 cities, 12 services); rebuild only changed sitemap dates, not published.
+- 2026-12-27 Sun job: social posts for next week drafted (5 posts, 2 teach, 1 product, 1 service page link, 1 question) in seo/social-drafts/2026-12-28-week.md; nothing scheduled, because there is no Posteeze business or connected account yet and the first week needs Muneez's yes. 0 pages changed, nothing sent to IndexNow.
+- 2026-12-27 Sun weekly summary: (1) Setup done 26 Dec: 129 pages live (117 city and service pages, 4 guides, /about, llms.txt), Search Console verified, IndexNow working. (2) One direct answer added (/services/social-media-scheduler/); 11 service pages still need one, one per Saturday. (3) Too early for clicks or indexing numbers; first report on Monday 4 Jan, growth test not before Monday 11 Jan 2027. (4) Not working yet: Bing import and the guides sitemap re-check wait for the browser; listings wait for a yes. (5) Social autopilot is blocked until a Posteeze business with connected accounts exists.
 - 2026-12-26 Sat 06:00 (Dubai, scheduled run) health: home, robots.txt (lists 3 sitemaps), 3 sitemaps, /dubai/ai-social-media-manager/, /guides/best-ai-video-generator/, /services/social-media-scheduler/, /about/ and llms.txt all 200; build clean (117 city and service pages, 8 cities, 12 services); the direct answer from the earlier run is live.
 - 2026-12-26 Sat 06:00 job: no change needed. Saturday's AI search job was already done today by the 01:21 setup run (one direct answer per Saturday); rebuild only changed sitemap dates, which were not published. 0 pages changed, nothing sent to IndexNow.
 - 2026-12-26 Sat 06:00 facts and listings: no new facts to check since the earlier run; listings still wait for Muneez's yes. Next Saturday: direct answer for the next service page (social-media-management-tool or ai-social-media-manager).
