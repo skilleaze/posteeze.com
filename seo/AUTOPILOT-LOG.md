@@ -11,6 +11,7 @@ Each run reads `seo/AUTOPILOT.md` (the rules) and this file, then adds three lin
 ## Needs browser (do when Muneez is at the computer, about once a week)
 - Search Console: re-check /sitemap-guides.xml (first try said "Couldn't fetch", the file itself answers 200).
 - Bing: import from Google Search Console, check sitemaps.
+- Search Console: export Performance (pages with views and clicks) into the log, so the Tuesday job can pick pages with views but few clicks; the cloud run cannot open Search Console.
 
 ## Setup facts
 - Live address: https://www.posteeze.com/ (posteeze.com redirects to www). Canonicals, sitemaps and page data use www.
@@ -46,6 +47,9 @@ Each run reads `seo/AUTOPILOT.md` (the rules) and this file, then adds three lin
 | There's An AI For That | - | Not found, awaiting yes | 26 Dec 2026 |
 
 ## Runs
+- 2026-12-29 Tue 05:59 (Dubai, scheduled run) health: home, robots.txt (3 sitemaps), sitemap.xml, sitemap-cities.xml, sitemap-guides.xml, /kochi/instagram-post-scheduler/, /guides/best-digital-marketing-agency-in-mangalore/, /services/ai-caption-generator/, /about/ and llms.txt all 200; build clean (117 city and service pages, 8 cities, 12 services); rebuild only changed sitemap dates, not published.
+- 2026-12-29 Tue job: no change needed. The Tuesday job needs Search Console views and clicks, which this cloud run cannot open, and the site is only 3 days old, so no page can honestly be called "views but few clicks" yet. Checks on all 128 built pages passed (unique titles and descriptions, one H1 each, no placeholders, no broken internal links). 0 pages changed, nothing sent to IndexNow.
+- 2026-12-29 Tue next: added a Search Console Performance export to "Needs browser" for future Tuesdays. First monthly report Monday 4 Jan 2027; growth test not before Monday 11 Jan 2027; WAVE stays 1.
 - 2026-12-28 Mon 06:00 (Dubai, scheduled run) health: home, robots.txt (3 sitemaps), sitemap.xml, sitemap-cities.xml, sitemap-guides.xml, /mangalore/social-media-scheduler/, /guides/best-ai-video-generator/, /services/ai-social-media-manager/, /about/ and llms.txt all 200; build clean (117 city and service pages, 8 cities, 12 services); rebuild only changed sitemap dates, not published.
 - 2026-12-28 Mon job: growth test not due (WAVE 1 opened 26 Dec, two weeks not passed), so WAVE stays 1 and nothing new opens. Checks on all 130 built pages passed (unique titles and descriptions, one H1 each, no placeholders, no broken internal links). No change needed: 0 pages changed, nothing sent to IndexNow.
 - 2026-12-28 Mon next: first monthly report on Monday 4 Jan 2027; growth test not before Monday 11 Jan 2027. Social drafts for this week still wait for a Posteeze business, connected accounts and Muneez's yes.
