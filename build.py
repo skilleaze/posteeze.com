@@ -267,8 +267,8 @@ document.querySelectorAll('.hero .cta, .final-box .cta, .plans').forEach(functio
 """ + FOOT
 
 
-def doc(path, title, desc, body):
-    return head(f"{title} | Posteeze", desc, path) + f"""<div class="wrap"><article class="doc">
+def doc(path, title, desc, body, ld=""):
+    return head(f"{title} | Posteeze", desc, path, ld) + f"""<div class="wrap"><article class="doc">
 <h1>{title}</h1><p class="date">Last updated {UPDATED}</p>
 {body}
 </article></div>
@@ -452,6 +452,13 @@ DELETION = doc("data-deletion", "Data Deletion", "How to delete your Posteeze da
 <p>If you remove Posteeze from your Facebook or Instagram settings, we delete the data we received through that connection. To check the status of a request, email <a href="mailto:{CONTACT}">{CONTACT}</a>.</p>
 """)
 
+ABOUT_LD = '<script type="application/ld+json">' + json.dumps({"@context": "https://schema.org", "@graph": [
+    {"@type": "AboutPage", "@id": f"{SITE_URL}/about/#webpage", "url": f"{SITE_URL}/about/", "name": "About Posteeze",
+     "isPartOf": {"@id": f"{SITE_URL}/#website"}, "about": {"@id": f"{SITE_URL}/#organization"}},
+    {"@type": "BreadcrumbList", "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Home", "item": f"{SITE_URL}/"},
+        {"@type": "ListItem", "position": 2, "name": "About", "item": f"{SITE_URL}/about/"}]}]}) + '</script>'
+
 ABOUT = doc("about", "About Posteeze", "Posteeze is an AI social media manager by Skilleaze Global LLP. What it does, who it is for, plans and how to reach us.", f"""
 <p><strong>Posteeze is an AI social media manager: it researches your industry, designs and writes posts and videos, and publishes them to your channels, and you approve each post first.</strong></p>
 <h2>What it does</h2>
@@ -468,7 +475,7 @@ ABOUT = doc("about", "About Posteeze", "Posteeze is an AI social media manager b
 <p>Start at <a href="{APP_URL}">app.posteeze.com</a>. Email <a href="mailto:{CONTACT}">{CONTACT}</a>.</p>
 <h2>Quick facts</h2>
 <ul><li>Name: Posteeze</li><li>Type: AI social media manager (web app)</li><li>Website: www.posteeze.com</li><li>App: app.posteeze.com</li><li>Company: Skilleaze Global LLP</li><li>Group: The Eaze Group</li><li>Email: {CONTACT}</li><li>Plans: Starter $20, Growth $49, Pro $99 a month; first month of posting free</li></ul>
-""")
+""", ABOUT_LD)
 
 LLMS = f"""# Posteeze
 
